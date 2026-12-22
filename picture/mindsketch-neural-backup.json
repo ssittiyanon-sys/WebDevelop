@@ -1,0 +1,3752 @@
+{
+  "version": 2,
+  "boards": [
+    {
+      "id": "id_vjpewf0r",
+      "title": "คลังสมองใหม่ 5",
+      "updatedAt": 1797470014208,
+      "bg": "dark-grid",
+      "activeLayerId": "id_15m1vgu6",
+      "colorCursor": 1,
+      "layers": [
+        {
+          "id": "id_15m1vgu6",
+          "name": "เครือข่ายโหนด & โซน (Neural)",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "id_5vlau6ha",
+          "name": "เส้นวาดอิสระ (Sketch)",
+          "visible": true,
+          "locked": false
+        }
+      ],
+      "items": []
+    },
+    {
+      "id": "id_gl6qpwc3",
+      "title": "JavaScript ES6+ (Deep Neural Map)",
+      "updatedAt": 1797469969359,
+      "bg": "dark-grid",
+      "activeLayerId": "layer_main",
+      "colorCursor": 4,
+      "layers": [
+        {
+          "id": "layer_main",
+          "name": "โครงสร้างหลัก JavaScript (Neural)",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "layer_sketch",
+          "name": "เส้นวาดอิสระ (Sketch)",
+          "visible": true,
+          "locked": false
+        }
+      ],
+      "items": [
+        {
+          "id": "j_root",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -115,
+          "y": -34,
+          "w": 230,
+          "h": 68,
+          "text": "JavaScript (ES6+)",
+          "color": "#facc15",
+          "textBold": true,
+          "textGlow": true,
+          "fontSize": 20,
+          "textColor": "#fef08a"
+        },
+        {
+          "id": "j_c1",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -475,
+          "y": -320,
+          "w": 255,
+          "h": 58,
+          "text": "#1 Core Types & Syntax",
+          "color": "#38bdf8",
+          "textBold": true
+        },
+        {
+          "id": "j_1_1",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -800,
+          "y": -490,
+          "w": 240,
+          "h": 46,
+          "text": "Variables (let / const / var)",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "j_1_2",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -800,
+          "y": -410,
+          "w": 240,
+          "h": 46,
+          "text": "Primitives vs Reference",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "j_1_2_a",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -1130,
+          "y": -452,
+          "w": 245,
+          "h": 44,
+          "text": "Stack vs Heap Memory",
+          "color": "#22d3ee"
+        },
+        {
+          "id": "j_1_2_b",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -1130,
+          "y": -394,
+          "w": 245,
+          "h": 44,
+          "text": "Shallow vs structuredClone()",
+          "color": "#22d3ee"
+        },
+        {
+          "id": "j_1_3",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -800,
+          "y": -325,
+          "w": 240,
+          "h": 46,
+          "text": "Type Coercion (=== vs ==)",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "j_1_4",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -800,
+          "y": -255,
+          "w": 240,
+          "h": 46,
+          "text": "Destructuring & Spread (...)",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "j_1_5",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -800,
+          "y": -185,
+          "w": 240,
+          "h": 46,
+          "text": "Optional Chaining (?.) & ??",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "j_c2",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -475,
+          "y": 235,
+          "w": 255,
+          "h": 58,
+          "text": "#2 Functions, Scope & Closures",
+          "color": "#34d399",
+          "textBold": true
+        },
+        {
+          "id": "j_2_1",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -800,
+          "y": 50,
+          "w": 240,
+          "h": 46,
+          "text": "Execution Context & Call Stack",
+          "color": "#34d399"
+        },
+        {
+          "id": "j_2_2",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -800,
+          "y": 118,
+          "w": 240,
+          "h": 46,
+          "text": "Lexical Scope & Hoisting (TDZ)",
+          "color": "#34d399"
+        },
+        {
+          "id": "j_2_3",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -800,
+          "y": 200,
+          "w": 240,
+          "h": 46,
+          "text": "Closures (Private State)",
+          "color": "#34d399"
+        },
+        {
+          "id": "j_2_3_a",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -1130,
+          "y": 168,
+          "w": 245,
+          "h": 44,
+          "text": "Memoization & Factory Fn",
+          "color": "#a3e635"
+        },
+        {
+          "id": "j_2_3_b",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -1130,
+          "y": 226,
+          "w": 245,
+          "h": 44,
+          "text": "Debounce & Throttle Pattern",
+          "color": "#a3e635"
+        },
+        {
+          "id": "j_2_4",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -800,
+          "y": 295,
+          "w": 240,
+          "h": 46,
+          "text": "this Binding (call / apply / bind)",
+          "color": "#34d399"
+        },
+        {
+          "id": "j_2_5",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -800,
+          "y": 365,
+          "w": 240,
+          "h": 46,
+          "text": "Arrow Fn vs Regular Function",
+          "color": "#34d399"
+        },
+        {
+          "id": "j_c3",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 190,
+          "y": -321,
+          "w": 255,
+          "h": 58,
+          "text": "#3 Async, Event Loop & Fetch",
+          "color": "#a855f7",
+          "textBold": true
+        },
+        {
+          "id": "j_3_1",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 550,
+          "y": -475,
+          "w": 245,
+          "h": 46,
+          "text": "Event Loop Architecture",
+          "color": "#a855f7"
+        },
+        {
+          "id": "j_3_1_a",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 880,
+          "y": -512,
+          "w": 255,
+          "h": 44,
+          "text": "Microtask Queue (Promises)",
+          "color": "#c084fc"
+        },
+        {
+          "id": "j_3_1_b",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 880,
+          "y": -454,
+          "w": 255,
+          "h": 44,
+          "text": "Macrotask Queue (setTimeout)",
+          "color": "#c084fc"
+        },
+        {
+          "id": "j_3_2",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 550,
+          "y": -375,
+          "w": 245,
+          "h": 46,
+          "text": "Promises (Pending/Fulfilled)",
+          "color": "#a855f7"
+        },
+        {
+          "id": "j_3_2_a",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 880,
+          "y": -375,
+          "w": 255,
+          "h": 44,
+          "text": "Promise.all / race / allSettled",
+          "color": "#c084fc"
+        },
+        {
+          "id": "j_3_3",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 550,
+          "y": -295,
+          "w": 245,
+          "h": 46,
+          "text": "async / await & try-catch",
+          "color": "#a855f7"
+        },
+        {
+          "id": "j_3_4",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 550,
+          "y": -220,
+          "w": 245,
+          "h": 46,
+          "text": "Fetch API, JSON & CORS",
+          "color": "#a855f7"
+        },
+        {
+          "id": "j_3_5",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 550,
+          "y": -145,
+          "w": 245,
+          "h": 46,
+          "text": "AbortController & WebSockets",
+          "color": "#a855f7"
+        },
+        {
+          "id": "j_c4",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 220,
+          "y": 235,
+          "w": 255,
+          "h": 58,
+          "text": "#4 DOM, OOP & Modern ES",
+          "color": "#f472b6",
+          "textBold": true
+        },
+        {
+          "id": "j_4_1",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 550,
+          "y": 55,
+          "w": 245,
+          "h": 46,
+          "text": "DOM Query & Manipulation",
+          "color": "#f472b6"
+        },
+        {
+          "id": "j_4_1_a",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 880,
+          "y": 22,
+          "w": 255,
+          "h": 44,
+          "text": "DocumentFragment (ลด Reflow)",
+          "color": "#fb7185"
+        },
+        {
+          "id": "j_4_1_b",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 880,
+          "y": 80,
+          "w": 255,
+          "h": 44,
+          "text": "Intersection / MutationObserver",
+          "color": "#fb7185"
+        },
+        {
+          "id": "j_4_2",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 550,
+          "y": 145,
+          "w": 245,
+          "h": 46,
+          "text": "Event Bubbling & Delegation",
+          "color": "#f472b6"
+        },
+        {
+          "id": "j_4_3",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 550,
+          "y": 215,
+          "w": 245,
+          "h": 46,
+          "text": "Prototypes & ES6 Classes",
+          "color": "#f472b6"
+        },
+        {
+          "id": "j_4_4",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 550,
+          "y": 285,
+          "w": 245,
+          "h": 46,
+          "text": "ES Modules (import / export)",
+          "color": "#f472b6"
+        },
+        {
+          "id": "j_4_5",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 550,
+          "y": 370,
+          "w": 245,
+          "h": 46,
+          "text": "Array Higher-Order Methods",
+          "color": "#f472b6"
+        },
+        {
+          "id": "j_4_5_a",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 880,
+          "y": 342,
+          "w": 255,
+          "h": 44,
+          "text": "map(), filter(), reduce()",
+          "color": "#fb7185"
+        },
+        {
+          "id": "j_4_5_b",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 880,
+          "y": 398,
+          "w": 255,
+          "h": 44,
+          "text": "find(), some(), every(), flatMap()",
+          "color": "#fb7185"
+        },
+        {
+          "id": "jc_r1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_root",
+          "toId": "j_c1",
+          "color": "#38bdf8",
+          "width": 2.8,
+          "dashed": false,
+          "arrow": "end",
+          "label": "พื้นฐานชนิดข้อมูล"
+        },
+        {
+          "id": "jc_r2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_root",
+          "toId": "j_c2",
+          "color": "#34d399",
+          "width": 2.8,
+          "dashed": false,
+          "arrow": "end",
+          "label": "ขอบเขต & ฟังก์ชัน"
+        },
+        {
+          "id": "jc_r3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_root",
+          "toId": "j_c3",
+          "color": "#a855f7",
+          "width": 2.8,
+          "dashed": false,
+          "arrow": "end",
+          "label": "ทำงานแบบ Async"
+        },
+        {
+          "id": "jc_r4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_root",
+          "toId": "j_c4",
+          "color": "#f472b6",
+          "width": 2.8,
+          "dashed": false,
+          "arrow": "end",
+          "label": "คุมหน้าเว็บ & โครงสร้าง"
+        },
+        {
+          "id": "jc_1_1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c1",
+          "toId": "j_1_1",
+          "color": "#38bdf8",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_1_2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c1",
+          "toId": "j_1_2",
+          "color": "#38bdf8",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_1_2a",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_1_2",
+          "toId": "j_1_2_a",
+          "color": "#22d3ee",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_1_2b",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_1_2",
+          "toId": "j_1_2_b",
+          "color": "#22d3ee",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_1_3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c1",
+          "toId": "j_1_3",
+          "color": "#38bdf8",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_1_4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c1",
+          "toId": "j_1_4",
+          "color": "#38bdf8",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_1_5",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c1",
+          "toId": "j_1_5",
+          "color": "#38bdf8",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_2_1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c2",
+          "toId": "j_2_1",
+          "color": "#34d399",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_2_2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c2",
+          "toId": "j_2_2",
+          "color": "#34d399",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_2_3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c2",
+          "toId": "j_2_3",
+          "color": "#34d399",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_2_3a",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_2_3",
+          "toId": "j_2_3_a",
+          "color": "#a3e635",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_2_3b",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_2_3",
+          "toId": "j_2_3_b",
+          "color": "#a3e635",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_2_4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c2",
+          "toId": "j_2_4",
+          "color": "#34d399",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_2_5",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c2",
+          "toId": "j_2_5",
+          "color": "#34d399",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_3_1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c3",
+          "toId": "j_3_1",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_3_1a",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_3_1",
+          "toId": "j_3_1_a",
+          "color": "#c084fc",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": "ความสำคัญสูงกว่า"
+        },
+        {
+          "id": "jc_3_1b",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_3_1",
+          "toId": "j_3_1_b",
+          "color": "#c084fc",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_3_2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c3",
+          "toId": "j_3_2",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_3_2a",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_3_2",
+          "toId": "j_3_2_a",
+          "color": "#c084fc",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_3_3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c3",
+          "toId": "j_3_3",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_3_4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c3",
+          "toId": "j_3_4",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_3_5",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c3",
+          "toId": "j_3_5",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_4_1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c4",
+          "toId": "j_4_1",
+          "color": "#f472b6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_4_1a",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_4_1",
+          "toId": "j_4_1_a",
+          "color": "#fb7185",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_4_1b",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_4_1",
+          "toId": "j_4_1_b",
+          "color": "#fb7185",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_4_2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c4",
+          "toId": "j_4_2",
+          "color": "#f472b6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_4_3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c4",
+          "toId": "j_4_3",
+          "color": "#f472b6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_4_4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c4",
+          "toId": "j_4_4",
+          "color": "#f472b6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_4_5",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_c4",
+          "toId": "j_4_5",
+          "color": "#f472b6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_4_5a",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_4_5",
+          "toId": "j_4_5_a",
+          "color": "#fb7185",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "jc_4_5b",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_4_5",
+          "toId": "j_4_5_b",
+          "color": "#fb7185",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "id_uv56zkm1",
+      "title": "HTML5 (Deep Neural Map)",
+      "updatedAt": 1765929600000,
+      "bg": "dark-grid",
+      "activeLayerId": "layer_main",
+      "colorCursor": 4,
+      "layers": [
+        {
+          "id": "layer_main",
+          "name": "โครงสร้างหลัก HTML5 (Neural)",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "layer_sketch",
+          "name": "เส้นวาดอิสระ (Sketch)",
+          "visible": true,
+          "locked": false
+        }
+      ],
+      "items": [
+        {
+          "id": "h_root",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -100,
+          "y": -34,
+          "w": 200,
+          "h": 68,
+          "text": "HTML5",
+          "color": "#fb923c",
+          "textBold": true,
+          "textGlow": true,
+          "fontSize": 20,
+          "textColor": "#ffffff"
+        },
+        {
+          "id": "h_c1",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -460,
+          "y": -320,
+          "w": 250,
+          "h": 58,
+          "text": "#1 Document & Metadata",
+          "color": "#38bdf8",
+          "textBold": true
+        },
+        {
+          "id": "h_1_1",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -780,
+          "y": -480,
+          "w": 230,
+          "h": 46,
+          "text": "<!DOCTYPE html> & <html>",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "h_1_2",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -780,
+          "y": -416,
+          "w": 230,
+          "h": 46,
+          "text": "<head>, <meta> & Charset",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "h_1_2_a",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -1100,
+          "y": -465,
+          "w": 235,
+          "h": 44,
+          "text": "Viewport (Responsive Mobile)",
+          "color": "#22d3ee"
+        },
+        {
+          "id": "h_1_2_b",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -1100,
+          "y": -408,
+          "w": 235,
+          "h": 44,
+          "text": "SEO Meta & Open Graph (OG)",
+          "color": "#22d3ee"
+        },
+        {
+          "id": "h_1_3",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -780,
+          "y": -330,
+          "w": 230,
+          "h": 46,
+          "text": "<link> & <script> Loading",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "h_1_3_a",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -1100,
+          "y": -350,
+          "w": 235,
+          "h": 44,
+          "text": "defer vs async (ไม่บล็อก DOM)",
+          "color": "#22d3ee"
+        },
+        {
+          "id": "h_1_3_b",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -1100,
+          "y": -294,
+          "w": 235,
+          "h": 44,
+          "text": "preload / preconnect Fonts",
+          "color": "#22d3ee"
+        },
+        {
+          "id": "h_1_4",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -780,
+          "y": -240,
+          "w": 230,
+          "h": 46,
+          "text": "DOM Tree & Parsing Lifecycle",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "h_c2",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -460,
+          "y": 230,
+          "w": 250,
+          "h": 58,
+          "text": "#2 Semantic & Accessibility",
+          "color": "#34d399",
+          "textBold": true
+        },
+        {
+          "id": "h_2_1",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -780,
+          "y": 40,
+          "w": 230,
+          "h": 46,
+          "text": "<header> & <nav>",
+          "color": "#34d399"
+        },
+        {
+          "id": "h_2_2",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -780,
+          "y": 104,
+          "w": 230,
+          "h": 46,
+          "text": "<main>, <article>, <section>",
+          "color": "#34d399"
+        },
+        {
+          "id": "h_2_3",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -780,
+          "y": 168,
+          "w": 230,
+          "h": 46,
+          "text": "<aside> & <footer>",
+          "color": "#34d399"
+        },
+        {
+          "id": "h_2_4",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -780,
+          "y": 248,
+          "w": 230,
+          "h": 46,
+          "text": "Accessibility (A11y & ARIA)",
+          "color": "#34d399"
+        },
+        {
+          "id": "h_2_4_a",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -1100,
+          "y": 195,
+          "w": 235,
+          "h": 44,
+          "text": "role, aria-label, aria-hidden",
+          "color": "#a3e635"
+        },
+        {
+          "id": "h_2_4_b",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -1100,
+          "y": 252,
+          "w": 235,
+          "h": 44,
+          "text": "Keyboard Focus & tabindex",
+          "color": "#a3e635"
+        },
+        {
+          "id": "h_2_4_c",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -1100,
+          "y": 309,
+          "w": 235,
+          "h": 44,
+          "text": "Alt Text & Screen Reader Tree",
+          "color": "#a3e635"
+        },
+        {
+          "id": "h_2_5",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -780,
+          "y": 350,
+          "w": 230,
+          "h": 46,
+          "text": "Text Semantics (<mark>, <time>)",
+          "color": "#34d399"
+        },
+        {
+          "id": "h_c3",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 210,
+          "y": -320,
+          "w": 250,
+          "h": 58,
+          "text": "#3 Content, Media & Graphics",
+          "color": "#a855f7",
+          "textBold": true
+        },
+        {
+          "id": "h_3_1",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": -480,
+          "w": 240,
+          "h": 46,
+          "text": "Headings (h1-h6), <p>, <a>",
+          "color": "#a855f7"
+        },
+        {
+          "id": "h_3_2",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": -416,
+          "w": 240,
+          "h": 46,
+          "text": "Lists (ul/ol/dl) & Tables",
+          "color": "#a855f7"
+        },
+        {
+          "id": "h_3_3",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": -340,
+          "w": 240,
+          "h": 46,
+          "text": "Responsive Images (<img>)",
+          "color": "#a855f7"
+        },
+        {
+          "id": "h_3_3_a",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 860,
+          "y": -380,
+          "w": 240,
+          "h": 44,
+          "text": "<picture>, srcset & sizes",
+          "color": "#f472b6"
+        },
+        {
+          "id": "h_3_3_b",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 860,
+          "y": -324,
+          "w": 240,
+          "h": 44,
+          "text": "loading=\"lazy\" & WebP/AVIF",
+          "color": "#f472b6"
+        },
+        {
+          "id": "h_3_4",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": -250,
+          "w": 240,
+          "h": 46,
+          "text": "<audio>, <video> & <track>",
+          "color": "#a855f7"
+        },
+        {
+          "id": "h_3_5",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": -175,
+          "w": 240,
+          "h": 46,
+          "text": "<canvas> & Inline <svg>",
+          "color": "#a855f7"
+        },
+        {
+          "id": "h_3_5_a",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 860,
+          "y": -205,
+          "w": 240,
+          "h": 44,
+          "text": "Canvas 2D / WebGL Pixel API",
+          "color": "#f472b6"
+        },
+        {
+          "id": "h_3_5_b",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 860,
+          "y": -148,
+          "w": 240,
+          "h": 44,
+          "text": "SVG Vector DOM & Path",
+          "color": "#f472b6"
+        },
+        {
+          "id": "h_c4",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 210,
+          "y": 230,
+          "w": 250,
+          "h": 58,
+          "text": "#4 Forms, Interactivity & APIs",
+          "color": "#facc15",
+          "textBold": true
+        },
+        {
+          "id": "h_4_1",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 60,
+          "w": 240,
+          "h": 46,
+          "text": "<form>, method, enctype",
+          "color": "#facc15"
+        },
+        {
+          "id": "h_4_2",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 140,
+          "w": 240,
+          "h": 46,
+          "text": "Input Types & Validation",
+          "color": "#facc15"
+        },
+        {
+          "id": "h_4_2_a",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 860,
+          "y": 100,
+          "w": 240,
+          "h": 44,
+          "text": "required, pattern, min/max",
+          "color": "#fb923c"
+        },
+        {
+          "id": "h_4_2_b",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 860,
+          "y": 158,
+          "w": 240,
+          "h": 44,
+          "text": "<label>, <fieldset>, <datalist>",
+          "color": "#fb923c"
+        },
+        {
+          "id": "h_4_3",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 230,
+          "w": 240,
+          "h": 46,
+          "text": "Native <dialog> & Popover",
+          "color": "#facc15"
+        },
+        {
+          "id": "h_4_4",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 300,
+          "w": 240,
+          "h": 46,
+          "text": "data-* Attributes & <details>",
+          "color": "#facc15"
+        },
+        {
+          "id": "h_4_5",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 380,
+          "w": 240,
+          "h": 46,
+          "text": "Web Components Templates",
+          "color": "#facc15"
+        },
+        {
+          "id": "h_4_5_a",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 860,
+          "y": 352,
+          "w": 240,
+          "h": 44,
+          "text": "<template> & <slot>",
+          "color": "#fb923c"
+        },
+        {
+          "id": "h_4_5_b",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 860,
+          "y": 408,
+          "w": 240,
+          "h": 44,
+          "text": "Shadow DOM Encapsulation",
+          "color": "#fb923c"
+        },
+        {
+          "id": "hc_r1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_root",
+          "toId": "h_c1",
+          "color": "#38bdf8",
+          "width": 2.8,
+          "dashed": false,
+          "arrow": "end",
+          "label": "โครงร่างเอกสาร"
+        },
+        {
+          "id": "hc_r2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_root",
+          "toId": "h_c2",
+          "color": "#34d399",
+          "width": 2.8,
+          "dashed": false,
+          "arrow": "end",
+          "label": "ความหมาย & A11y"
+        },
+        {
+          "id": "hc_r3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_root",
+          "toId": "h_c3",
+          "color": "#a855f7",
+          "width": 2.8,
+          "dashed": false,
+          "arrow": "end",
+          "label": "เนื้อหา & สื่อ"
+        },
+        {
+          "id": "hc_r4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_root",
+          "toId": "h_c4",
+          "color": "#facc15",
+          "width": 2.8,
+          "dashed": false,
+          "arrow": "end",
+          "label": "รับข้อมูล & โต้ตอบ"
+        },
+        {
+          "id": "hc_1_1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c1",
+          "toId": "h_1_1",
+          "color": "#38bdf8",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_1_2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c1",
+          "toId": "h_1_2",
+          "color": "#38bdf8",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_1_2a",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_1_2",
+          "toId": "h_1_2_a",
+          "color": "#22d3ee",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_1_2b",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_1_2",
+          "toId": "h_1_2_b",
+          "color": "#22d3ee",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_1_3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c1",
+          "toId": "h_1_3",
+          "color": "#38bdf8",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_1_3a",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_1_3",
+          "toId": "h_1_3_a",
+          "color": "#22d3ee",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_1_3b",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_1_3",
+          "toId": "h_1_3_b",
+          "color": "#22d3ee",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_1_4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c1",
+          "toId": "h_1_4",
+          "color": "#38bdf8",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_2_1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c2",
+          "toId": "h_2_1",
+          "color": "#34d399",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_2_2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c2",
+          "toId": "h_2_2",
+          "color": "#34d399",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_2_3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c2",
+          "toId": "h_2_3",
+          "color": "#34d399",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_2_4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c2",
+          "toId": "h_2_4",
+          "color": "#34d399",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_2_4a",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_2_4",
+          "toId": "h_2_4_a",
+          "color": "#a3e635",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_2_4b",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_2_4",
+          "toId": "h_2_4_b",
+          "color": "#a3e635",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_2_4c",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_2_4",
+          "toId": "h_2_4_c",
+          "color": "#a3e635",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_2_5",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c2",
+          "toId": "h_2_5",
+          "color": "#34d399",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_3_1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c3",
+          "toId": "h_3_1",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_3_2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c3",
+          "toId": "h_3_2",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_3_3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c3",
+          "toId": "h_3_3",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_3_3a",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_3_3",
+          "toId": "h_3_3_a",
+          "color": "#f472b6",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_3_3b",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_3_3",
+          "toId": "h_3_3_b",
+          "color": "#f472b6",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_3_4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c3",
+          "toId": "h_3_4",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_3_5",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c3",
+          "toId": "h_3_5",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_3_5a",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_3_5",
+          "toId": "h_3_5_a",
+          "color": "#f472b6",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_3_5b",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_3_5",
+          "toId": "h_3_5_b",
+          "color": "#f472b6",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_4_1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c4",
+          "toId": "h_4_1",
+          "color": "#facc15",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_4_2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c4",
+          "toId": "h_4_2",
+          "color": "#facc15",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_4_2a",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_4_2",
+          "toId": "h_4_2_a",
+          "color": "#fb923c",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_4_2b",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_4_2",
+          "toId": "h_4_2_b",
+          "color": "#fb923c",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_4_3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c4",
+          "toId": "h_4_3",
+          "color": "#facc15",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_4_4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c4",
+          "toId": "h_4_4",
+          "color": "#facc15",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_4_5",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_c4",
+          "toId": "h_4_5",
+          "color": "#facc15",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_4_5a",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_4_5",
+          "toId": "h_4_5_a",
+          "color": "#fb923c",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "hc_4_5b",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "h_4_5",
+          "toId": "h_4_5_b",
+          "color": "#fb923c",
+          "width": 2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "id_zbkcq7kk",
+      "title": "CSS",
+      "updatedAt": 1797469367358,
+      "bg": "dark-grid",
+      "activeLayerId": "layer_main",
+      "colorCursor": 5,
+      "layers": [
+        {
+          "id": "layer_main",
+          "name": "เครือข่ายโหนด & โซน (Neural)",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "layer_sketch",
+          "name": "เส้นวาดอิสระ (Sketch)",
+          "visible": true,
+          "locked": false
+        }
+      ],
+      "items": [
+        {
+          "id": "id_ojczosmx",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -90,
+          "y": -32,
+          "w": 180,
+          "h": 64,
+          "text": "CSS",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "id_0uxnpf82",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -440,
+          "y": -300,
+          "w": 230,
+          "h": 58,
+          "text": "#1 Core Mechanics",
+          "color": "#06b6d4"
+        },
+        {
+          "id": "id_dz7ysdz1",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": -504,
+          "w": 210,
+          "h": 46,
+          "text": "Box Model",
+          "color": "#06b6d4"
+        },
+        {
+          "id": "id_rsl0wixg",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": -444,
+          "w": 210,
+          "h": 46,
+          "text": "Selectors",
+          "color": "#06b6d4"
+        },
+        {
+          "id": "id_sdmzau22",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": -384,
+          "w": 210,
+          "h": 46,
+          "text": "Nesting",
+          "color": "#06b6d4"
+        },
+        {
+          "id": "id_vxhca4nz",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": -324,
+          "w": 210,
+          "h": 46,
+          "text": "The cascade",
+          "color": "#06b6d4"
+        },
+        {
+          "id": "id_52q5yio6",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": -264,
+          "w": 210,
+          "h": 46,
+          "text": "Specificity",
+          "color": "#06b6d4"
+        },
+        {
+          "id": "id_j0r0uqnp",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": -204,
+          "w": 210,
+          "h": 46,
+          "text": "Inheritance",
+          "color": "#06b6d4"
+        },
+        {
+          "id": "id_2qhnvo1p",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": -144,
+          "w": 210,
+          "h": 46,
+          "text": "Custom Properties",
+          "color": "#06b6d4"
+        },
+        {
+          "id": "id_r5redye5",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": -84,
+          "w": 210,
+          "h": 46,
+          "text": "Functions",
+          "color": "#06b6d4"
+        },
+        {
+          "id": "id_6wm2d3tw",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -460,
+          "y": 242,
+          "w": 250,
+          "h": 58,
+          "text": "#2 Layout, Sizing & Responsive",
+          "color": "#10b981"
+        },
+        {
+          "id": "id_mcm8pxd1",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": 38,
+          "w": 210,
+          "h": 46,
+          "text": "Sizing Units",
+          "color": "#10b981"
+        },
+        {
+          "id": "id_siswqg0h",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": 98,
+          "w": 210,
+          "h": 46,
+          "text": "Layout",
+          "color": "#10b981"
+        },
+        {
+          "id": "id_3y1qqrjy",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": 158,
+          "w": 210,
+          "h": 46,
+          "text": "Flexbox",
+          "color": "#10b981"
+        },
+        {
+          "id": "id_ed0xoytu",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": 218,
+          "w": 210,
+          "h": 46,
+          "text": "Grid",
+          "color": "#10b981"
+        },
+        {
+          "id": "id_tvvh0dcw",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": 278,
+          "w": 210,
+          "h": 46,
+          "text": "Spacing",
+          "color": "#10b981"
+        },
+        {
+          "id": "id_5l36zjnh",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": 338,
+          "w": 210,
+          "h": 46,
+          "text": "Overflow",
+          "color": "#10b981"
+        },
+        {
+          "id": "id_pdczwwv3",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": 398,
+          "w": 210,
+          "h": 46,
+          "text": "Logical Properties",
+          "color": "#10b981"
+        },
+        {
+          "id": "id_akk7s4ga",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -740,
+          "y": 458,
+          "w": 210,
+          "h": 46,
+          "text": "Container queries",
+          "color": "#10b981"
+        },
+        {
+          "id": "id_ju8y67rt",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 203,
+          "y": -310,
+          "w": 250,
+          "h": 58,
+          "text": "#3 Styling & Visual Effects",
+          "color": "#a855f7"
+        },
+        {
+          "id": "id_zhbdgoy5",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": -674,
+          "w": 260,
+          "h": 46,
+          "text": "Color",
+          "color": "#a855f7"
+        },
+        {
+          "id": "id_7e2s1j82",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": -616,
+          "w": 260,
+          "h": 46,
+          "text": "Backgrounds",
+          "color": "#a855f7"
+        },
+        {
+          "id": "id_ubmf0xgb",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": -558,
+          "w": 260,
+          "h": 46,
+          "text": "Text and typography",
+          "color": "#a855f7"
+        },
+        {
+          "id": "id_38e9j507",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": -500,
+          "w": 260,
+          "h": 46,
+          "text": "Borders",
+          "color": "#a855f7"
+        },
+        {
+          "id": "id_32xopt57",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": -442,
+          "w": 260,
+          "h": 46,
+          "text": "Shadows",
+          "color": "#a855f7"
+        },
+        {
+          "id": "id_1r9ligrh",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": -384,
+          "w": 260,
+          "h": 46,
+          "text": "Gradients",
+          "color": "#a855f7"
+        },
+        {
+          "id": "id_67d0uvbc",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": -326,
+          "w": 260,
+          "h": 46,
+          "text": "Lists",
+          "color": "#a855f7"
+        },
+        {
+          "id": "id_smp2lggq",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": -268,
+          "w": 260,
+          "h": 46,
+          "text": "Counters",
+          "color": "#a855f7"
+        },
+        {
+          "id": "id_rwnl3bou",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 538,
+          "y": -212,
+          "w": 261,
+          "h": 49,
+          "text": "Paths, shapes, clipping,\n and masking",
+          "color": "#a855f7"
+        },
+        {
+          "id": "id_yuc9k776",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 541,
+          "y": -138,
+          "w": 260,
+          "h": 46,
+          "text": "Filters",
+          "color": "#a855f7"
+        },
+        {
+          "id": "id_ghxhnf16",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 541,
+          "y": -80,
+          "w": 260,
+          "h": 46,
+          "text": "Blend Modes",
+          "color": "#a855f7"
+        },
+        {
+          "id": "id_235jk8mo",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 189,
+          "y": 239,
+          "w": 270,
+          "h": 58,
+          "text": "#4 Interactivity, Layering & Motion",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "id_8jptk0o9",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 55,
+          "w": 260,
+          "h": 46,
+          "text": "Pseudo-classes",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "id_vmp6j241",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 113,
+          "w": 260,
+          "h": 46,
+          "text": "Pseudo-elements",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "id_ujb4h9b3",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 171,
+          "w": 260,
+          "h": 46,
+          "text": "Focus",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "id_rzpurm8v",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 229,
+          "w": 260,
+          "h": 46,
+          "text": "Cursors and pointers",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "id_hk6yagwf",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 287,
+          "w": 260,
+          "h": 46,
+          "text": "Z-index and stacking contexts",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "id_xbu56ngo",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 345,
+          "w": 260,
+          "h": 46,
+          "text": "Popover and dialog",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "id_fm4n2ldl",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 403,
+          "w": 260,
+          "h": 46,
+          "text": "Anchor positioning",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "id_r0cj8fs1",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 461,
+          "w": 260,
+          "h": 46,
+          "text": "Transitions",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "id_csys36xt",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 519,
+          "w": 260,
+          "h": 46,
+          "text": "Animations",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "id_ziazvp56",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 540,
+          "y": 577,
+          "w": 260,
+          "h": 46,
+          "text": "View Transitions for SPAs",
+          "color": "#3b82f6"
+        },
+        {
+          "id": "c_root_1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ojczosmx",
+          "toId": "id_0uxnpf82",
+          "color": "#06b6d4",
+          "width": 2.8,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_root_2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ojczosmx",
+          "toId": "id_6wm2d3tw",
+          "color": "#10b981",
+          "width": 2.8,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_root_3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ojczosmx",
+          "toId": "id_ju8y67rt",
+          "color": "#a855f7",
+          "width": 2.8,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_root_4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ojczosmx",
+          "toId": "id_235jk8mo",
+          "color": "#3b82f6",
+          "width": 2.8,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_1_1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_0uxnpf82",
+          "toId": "id_dz7ysdz1",
+          "color": "#06b6d4",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_1_2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_0uxnpf82",
+          "toId": "id_rsl0wixg",
+          "color": "#06b6d4",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_1_3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_0uxnpf82",
+          "toId": "id_sdmzau22",
+          "color": "#06b6d4",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_1_4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_0uxnpf82",
+          "toId": "id_vxhca4nz",
+          "color": "#06b6d4",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_1_5",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_0uxnpf82",
+          "toId": "id_52q5yio6",
+          "color": "#06b6d4",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_1_6",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_0uxnpf82",
+          "toId": "id_j0r0uqnp",
+          "color": "#06b6d4",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_1_7",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_0uxnpf82",
+          "toId": "id_2qhnvo1p",
+          "color": "#06b6d4",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_1_8",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_0uxnpf82",
+          "toId": "id_r5redye5",
+          "color": "#06b6d4",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_2_1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_6wm2d3tw",
+          "toId": "id_mcm8pxd1",
+          "color": "#10b981",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_2_2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_6wm2d3tw",
+          "toId": "id_siswqg0h",
+          "color": "#10b981",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_2_3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_6wm2d3tw",
+          "toId": "id_3y1qqrjy",
+          "color": "#10b981",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_2_4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_6wm2d3tw",
+          "toId": "id_ed0xoytu",
+          "color": "#10b981",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_2_5",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_6wm2d3tw",
+          "toId": "id_tvvh0dcw",
+          "color": "#10b981",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_2_6",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_6wm2d3tw",
+          "toId": "id_5l36zjnh",
+          "color": "#10b981",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_2_7",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_6wm2d3tw",
+          "toId": "id_pdczwwv3",
+          "color": "#10b981",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_2_8",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_6wm2d3tw",
+          "toId": "id_akk7s4ga",
+          "color": "#10b981",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_3_1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ju8y67rt",
+          "toId": "id_zhbdgoy5",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_3_2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ju8y67rt",
+          "toId": "id_7e2s1j82",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_3_3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ju8y67rt",
+          "toId": "id_ubmf0xgb",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_3_4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ju8y67rt",
+          "toId": "id_38e9j507",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_3_5",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ju8y67rt",
+          "toId": "id_32xopt57",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_3_6",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ju8y67rt",
+          "toId": "id_1r9ligrh",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_3_7",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ju8y67rt",
+          "toId": "id_67d0uvbc",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_3_8",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ju8y67rt",
+          "toId": "id_smp2lggq",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_3_9",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ju8y67rt",
+          "toId": "id_rwnl3bou",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_3_10",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ju8y67rt",
+          "toId": "id_yuc9k776",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_3_11",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_ju8y67rt",
+          "toId": "id_ghxhnf16",
+          "color": "#a855f7",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_4_1",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_235jk8mo",
+          "toId": "id_8jptk0o9",
+          "color": "#3b82f6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_4_2",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_235jk8mo",
+          "toId": "id_vmp6j241",
+          "color": "#3b82f6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_4_3",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_235jk8mo",
+          "toId": "id_ujb4h9b3",
+          "color": "#3b82f6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_4_4",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_235jk8mo",
+          "toId": "id_rzpurm8v",
+          "color": "#3b82f6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_4_5",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_235jk8mo",
+          "toId": "id_hk6yagwf",
+          "color": "#3b82f6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_4_6",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_235jk8mo",
+          "toId": "id_xbu56ngo",
+          "color": "#3b82f6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_4_7",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_235jk8mo",
+          "toId": "id_fm4n2ldl",
+          "color": "#3b82f6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_4_8",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_235jk8mo",
+          "toId": "id_r0cj8fs1",
+          "color": "#3b82f6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_4_9",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_235jk8mo",
+          "toId": "id_csys36xt",
+          "color": "#3b82f6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        },
+        {
+          "id": "c_4_10",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "id_235jk8mo",
+          "toId": "id_ziazvp56",
+          "color": "#3b82f6",
+          "width": 2.2,
+          "dashed": false,
+          "arrow": "end",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "id": "id_iq6312t2",
+      "title": "Full-Stack Neural Map (HTML/CSS/JS + C#/.NET Core + SQL)",
+      "updatedAt": 1797468105817,
+      "bg": "dark-grid",
+      "activeLayerId": "layer_main",
+      "colorCursor": 6,
+      "layers": [
+        {
+          "id": "layer_main",
+          "name": "โครงสร้างหลัก & โซน (Core Neural)",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "layer_rules",
+          "name": "กฎ & ฟังก์ชันเชื่อมโยง (Rules & Synapses)",
+          "visible": true,
+          "locked": false
+        },
+        {
+          "id": "layer_sketch",
+          "name": "เส้นวาดเพิ่มเติม (Sketch)",
+          "visible": true,
+          "locked": false
+        }
+      ],
+      "items": [
+        {
+          "id": "z_frontend",
+          "type": "zone",
+          "layerId": "layer_main",
+          "x": -1522,
+          "y": -421,
+          "w": 1038,
+          "h": 717,
+          "title": "โซน 1: Frontend Layer (HTML + CSS + JavaScript)",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "z_backend",
+          "type": "zone",
+          "layerId": "layer_main",
+          "x": -340,
+          "y": -420,
+          "w": 760,
+          "h": 675,
+          "title": "โซน 2: Backend Core (C# + .NET Core Runtime)",
+          "color": "#a855f7"
+        },
+        {
+          "id": "z_sql",
+          "type": "zone",
+          "layerId": "layer_main",
+          "x": 520,
+          "y": -420,
+          "w": 759,
+          "h": 669,
+          "title": "โซน 3: Database Engine (SQL Relational Data)",
+          "color": "#34d399"
+        },
+        {
+          "id": "z_benefits",
+          "type": "zone",
+          "layerId": "layer_main",
+          "x": -880,
+          "y": 390,
+          "w": 1720,
+          "h": 310,
+          "title": "โซน 4: กรุ๊ปประโยชน์จากการเชื่อมโยงทั้งหมดเข้าด้วยกัน (Full-Stack Synergy)",
+          "color": "#facc15"
+        },
+        {
+          "id": "n_html",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -1287,
+          "y": -381,
+          "w": 220,
+          "h": 72,
+          "text": "HTML5 (โครงสร้าง DOM)\n<form>, <section>, <canvas>",
+          "color": "#fb923c"
+        },
+        {
+          "id": "n_html_rule",
+          "type": "node",
+          "layerId": "layer_rules",
+          "x": -1502,
+          "y": -253,
+          "w": 220,
+          "h": 66,
+          "text": "กฎ: Valid DOM Tree\nSemantic Tags & SEO/A11y",
+          "color": "#fb923c"
+        },
+        {
+          "id": "n_css",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -1288,
+          "y": -119,
+          "w": 220,
+          "h": 72,
+          "text": "CSS3 / Tailwind (ตกแต่ง UI)\nFlexbox, Grid, Animation",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "n_css_rule",
+          "type": "node",
+          "layerId": "layer_rules",
+          "x": -1285,
+          "y": 82,
+          "w": 220,
+          "h": 66,
+          "text": "กฎ: Box Model & Cascade\nSpecificity & Media Query",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "n_js",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -902,
+          "y": -293,
+          "w": 250,
+          "h": 80,
+          "text": "JavaScript (สมองฝั่ง Client)\nEvent Loop, Async/Await",
+          "color": "#facc15"
+        },
+        {
+          "id": "n_js_fn",
+          "type": "node",
+          "layerId": "layer_rules",
+          "x": -872,
+          "y": -59,
+          "w": 250,
+          "h": 74,
+          "text": "ฟังก์ชัน: fetch(), JSON.parse()\naddEventListener(), Validate",
+          "color": "#facc15"
+        },
+        {
+          "id": "n_js_state",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -883,
+          "y": 92,
+          "w": 250,
+          "h": 72,
+          "text": "Client State & Reactivity\nอัปเดตหน้าจอไม่ต้องรีเฟรช",
+          "color": "#facc15"
+        },
+        {
+          "id": "j_http",
+          "type": "junction",
+          "layerId": "layer_main",
+          "x": -422,
+          "y": -21,
+          "color": "#22d3ee"
+        },
+        {
+          "id": "n_dotnet_pipe",
+          "type": "node",
+          "layerId": "layer_rules",
+          "x": -300,
+          "y": -355,
+          "w": 260,
+          "h": 74,
+          "text": "กฎ Middleware Pipeline\nCORS → JWT Auth → Routing",
+          "color": "#c084fc"
+        },
+        {
+          "id": "n_dotnet",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -300,
+          "y": -200,
+          "w": 260,
+          "h": 86,
+          "text": ".NET Core / ASP.NET Core\nWeb API, Kestrel Server\nDependency Injection (DI)",
+          "color": "#a855f7"
+        },
+        {
+          "id": "n_cs_fn",
+          "type": "node",
+          "layerId": "layer_rules",
+          "x": 114,
+          "y": -359,
+          "w": 270,
+          "h": 74,
+          "text": "ฟังก์ชันหลัก C# Backend\nController, Service, DTO\nTask<IActionResult>",
+          "color": "#818cf8"
+        },
+        {
+          "id": "n_csharp",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 133,
+          "y": -197,
+          "w": 270,
+          "h": 86,
+          "text": "C# (ตรรกะธุรกิจ / Logic)\nStrong Typing, OOP, LINQ\nAsync/Await Multi-thread",
+          "color": "#818cf8"
+        },
+        {
+          "id": "n_efcore",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -134,
+          "y": -37,
+          "w": 280,
+          "h": 84,
+          "text": "Entity Framework Core (ORM)\nแปลง C# LINQ ↔ คำสั่ง SQL\nDbContext & Code Migrations",
+          "color": "#f472b6"
+        },
+        {
+          "id": "n_sec_rule",
+          "type": "node",
+          "layerId": "layer_rules",
+          "x": -135,
+          "y": 110,
+          "w": 280,
+          "h": 78,
+          "text": "กฎความปลอดภัย (Security)\nParameterized Query กัน SQLi\nModel Validation ก่อนลง DB",
+          "color": "#f87171"
+        },
+        {
+          "id": "j_data",
+          "type": "junction",
+          "layerId": "layer_main",
+          "x": 430,
+          "y": -10,
+          "color": "#34d399"
+        },
+        {
+          "id": "n_sql_crud",
+          "type": "node",
+          "layerId": "layer_rules",
+          "x": 563,
+          "y": -385,
+          "w": 250,
+          "h": 76,
+          "text": "ฟังก์ชัน SQL (CRUD & Query)\nSELECT, INSERT, UPDATE, DELETE\nJOIN, GROUP BY, CTE",
+          "color": "#10b981"
+        },
+        {
+          "id": "n_sql_acid",
+          "type": "node",
+          "layerId": "layer_rules",
+          "x": 1016,
+          "y": -351,
+          "w": 230,
+          "h": 76,
+          "text": "กฎ ACID Transaction\nAtomicity, Consistency\nIsolation, Durability",
+          "color": "#a3e635"
+        },
+        {
+          "id": "n_sql",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 560,
+          "y": -195,
+          "w": 250,
+          "h": 86,
+          "text": "SQL Database Engine\nTables, Primary/Foreign Key\nRelational Schema",
+          "color": "#34d399"
+        },
+        {
+          "id": "n_sql_perf",
+          "type": "node",
+          "layerId": "layer_rules",
+          "x": 1028,
+          "y": -170,
+          "w": 230,
+          "h": 86,
+          "text": "กฎ Normalization & Index\n1NF-3NF ลดข้อมูลซ้ำซ้อน\nB-Tree Index ค้นไวระดับ ms",
+          "color": "#a3e635"
+        },
+        {
+          "id": "n_sql_proc",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 556,
+          "y": 47,
+          "w": 250,
+          "h": 78,
+          "text": "Stored Procedure & Views\nTrigger & Window Functions",
+          "color": "#34d399"
+        },
+        {
+          "id": "n_sql_backup",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 1022,
+          "y": -8,
+          "w": 230,
+          "h": 78,
+          "text": "Persistence & Recovery\nเก็บข้อมูลถาวร + Backup Log",
+          "color": "#22d3ee"
+        },
+        {
+          "id": "j_synergy",
+          "type": "junction",
+          "layerId": "layer_main",
+          "x": -20,
+          "y": 315,
+          "color": "#facc15"
+        },
+        {
+          "id": "n_ben_ux",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -855,
+          "y": 464,
+          "w": 260,
+          "h": 88,
+          "text": "1. UX ลื่นไหล & Responsive\nโต้ตอบทันทีแบบ Real-time\nรองรับ Windows, iOS, Web",
+          "color": "#38bdf8"
+        },
+        {
+          "id": "n_ben_scale",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -540,
+          "y": 465,
+          "w": 260,
+          "h": 88,
+          "text": "2. รองรับผู้ใช้จำนวนมาก\n.NET Core ไว + Async I/O\nCross-Platform Deploy ง่าย",
+          "color": "#a855f7"
+        },
+        {
+          "id": "n_ben_sec",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": -234,
+          "y": 464,
+          "w": 260,
+          "h": 88,
+          "text": "3. ปลอดภัย & ข้อมูลแม่นยำ\nC# Type-Safe + JWT Auth\nSQL ACID กันข้อมูลพัง/รั่ว",
+          "color": "#f87171"
+        },
+        {
+          "id": "n_ben_maint",
+          "type": "node",
+          "layerId": "layer_main",
+          "x": 60,
+          "y": 468,
+          "w": 260,
+          "h": 88,
+          "text": "4. แยกชั้นดูแลรักษาง่าย\nแยก UI / Logic / Data ชัด\nต่อยอดฟีเจอร์ใหม่ไม่พังของเดิม",
+          "color": "#34d399"
+        },
+        {
+          "id": "n_wb_flow",
+          "type": "whiteboard",
+          "layerId": "layer_main",
+          "x": 370,
+          "y": 435,
+          "w": 430,
+          "h": 230,
+          "text": "ไวท์บอร์ด: End-to-End Data Flow (วาดต่อได้เลย)",
+          "color": "#facc15",
+          "bg": "dots",
+          "strokes": [
+            {
+              "id": "s_wb_1",
+              "tool": "rect",
+              "color": "#38bdf8",
+              "width": 5,
+              "points": [
+                {
+                  "x": 60,
+                  "y": 140
+                },
+                {
+                  "x": 220,
+                  "y": 310
+                }
+              ]
+            },
+            {
+              "id": "s_wb_2",
+              "tool": "arrow",
+              "color": "#facc15",
+              "width": 5,
+              "points": [
+                {
+                  "x": 235,
+                  "y": 195
+                },
+                {
+                  "x": 325,
+                  "y": 195
+                }
+              ]
+            },
+            {
+              "id": "s_wb_3",
+              "tool": "arrow",
+              "color": "#22d3ee",
+              "width": 5,
+              "points": [
+                {
+                  "x": 325,
+                  "y": 255
+                },
+                {
+                  "x": 235,
+                  "y": 255
+                }
+              ]
+            },
+            {
+              "id": "s_wb_4",
+              "tool": "rect",
+              "color": "#a855f7",
+              "width": 5,
+              "points": [
+                {
+                  "x": 340,
+                  "y": 140
+                },
+                {
+                  "x": 500,
+                  "y": 310
+                }
+              ]
+            },
+            {
+              "id": "s_wb_5",
+              "tool": "arrow",
+              "color": "#f472b6",
+              "width": 5,
+              "points": [
+                {
+                  "x": 515,
+                  "y": 195
+                },
+                {
+                  "x": 605,
+                  "y": 195
+                }
+              ]
+            },
+            {
+              "id": "s_wb_6",
+              "tool": "arrow",
+              "color": "#34d399",
+              "width": 5,
+              "points": [
+                {
+                  "x": 605,
+                  "y": 255
+                },
+                {
+                  "x": 515,
+                  "y": 255
+                }
+              ]
+            },
+            {
+              "id": "s_wb_7",
+              "tool": "circle",
+              "color": "#34d399",
+              "width": 5,
+              "points": [
+                {
+                  "x": 620,
+                  "y": 140
+                },
+                {
+                  "x": 755,
+                  "y": 310
+                }
+              ]
+            },
+            {
+              "id": "id_ur6plsrw",
+              "tool": "pen",
+              "color": "#ffffff",
+              "width": 5,
+              "points": [
+                {
+                  "x": 758.2855693634289,
+                  "y": 278.1048392163419
+                },
+                {
+                  "x": 758.2855693634289,
+                  "y": 282.58026344471085
+                },
+                {
+                  "x": 755.0582204176505,
+                  "y": 282.58026344471085
+                },
+                {
+                  "x": 748.6035225260939,
+                  "y": 287.0556876730799
+                },
+                {
+                  "x": 738.921475688759,
+                  "y": 287.0556876730799
+                },
+                {
+                  "x": 729.2394288514241,
+                  "y": 291.53111190144887
+                },
+                {
+                  "x": 709.8753351767541,
+                  "y": 291.53111190144887
+                },
+                {
+                  "x": 693.7385904478626,
+                  "y": 296.0065361298179
+                },
+                {
+                  "x": 671.1471478274144,
+                  "y": 296.0065361298179
+                },
+                {
+                  "x": 645.328356261188,
+                  "y": 296.0065361298179
+                },
+                {
+                  "x": 619.5095646949615,
+                  "y": 296.0065361298179
+                },
+                {
+                  "x": 584.0087262914001,
+                  "y": 296.0065361298179
+                },
+                {
+                  "x": 529.1437942131688,
+                  "y": 296.0065361298179
+                },
+                {
+                  "x": 483.96090897227236,
+                  "y": 296.0065361298179
+                },
+                {
+                  "x": 432.32332583981935,
+                  "y": 296.0065361298179
+                },
+                {
+                  "x": 387.14044059892296,
+                  "y": 296.0065361298179
+                },
+                {
+                  "x": 325.82081062913505,
+                  "y": 296.0065361298179
+                },
+                {
+                  "x": 274.1832274966821,
+                  "y": 296.0065361298179
+                },
+                {
+                  "x": 219.31829541845082,
+                  "y": 296.0065361298179
+                },
+                {
+                  "x": 148.31661861132793,
+                  "y": 304.9573845865559
+                },
+                {
+                  "x": 90.22433758731832,
+                  "y": 304.9573845865559
+                },
+                {
+                  "x": 48.268801292200266,
+                  "y": 313.90823304329393
+                },
+                {
+                  "x": -3.3687818402527276,
+                  "y": 318.38365727166297
+                },
+                {
+                  "x": -42.09696918959247,
+                  "y": 322.85908150003195
+                },
+                {
+                  "x": -93.73455232204546,
+                  "y": 331.80992995677
+                },
+                {
+                  "x": -126.00804177982859,
+                  "y": 336.285354185139
+                },
+                {
+                  "x": -155.0541822918334,
+                  "y": 336.285354185139
+                },
+                {
+                  "x": -187.3276717496165,
+                  "y": 345.236202641877
+                },
+                {
+                  "x": -203.46441647850807,
+                  "y": 345.236202641877
+                },
+                {
+                  "x": -226.05585909895623,
+                  "y": 349.71162687024605
+                },
+                {
+                  "x": -251.87465066518274,
+                  "y": 349.71162687024605
+                },
+                {
+                  "x": -268.01139539407427,
+                  "y": 354.18705109861503
+                },
+                {
+                  "x": -284.14814012296586,
+                  "y": 354.18705109861503
+                },
+                {
+                  "x": -290.6028380145225,
+                  "y": 354.18705109861503
+                },
+                {
+                  "x": -300.28488485185744,
+                  "y": 354.18705109861503
+                },
+                {
+                  "x": -303.51223379763576,
+                  "y": 354.18705109861503
+                },
+                {
+                  "x": -306.739582743414,
+                  "y": 354.18705109861503
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c_html_rule",
+          "type": "connector",
+          "layerId": "layer_rules",
+          "fromId": "n_html",
+          "toId": "n_html_rule",
+          "color": "#fb923c",
+          "width": 2.2,
+          "dashed": true,
+          "arrow": "end",
+          "label": "ยึดกฎโครงสร้าง"
+        },
+        {
+          "id": "c_css_rule",
+          "type": "connector",
+          "layerId": "layer_rules",
+          "fromId": "n_css",
+          "toId": "n_css_rule",
+          "color": "#38bdf8",
+          "width": 2.2,
+          "dashed": true,
+          "arrow": "end",
+          "label": "คำนวณเลย์เอาต์"
+        },
+        {
+          "id": "c_html_css",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "n_html",
+          "toId": "n_css",
+          "color": "#38bdf8",
+          "width": 2.6,
+          "dashed": false,
+          "arrow": "both",
+          "label": "เกิดหน้าเว็บสวยงาม"
+        },
+        {
+          "id": "c_html_js",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "n_html",
+          "toId": "n_js",
+          "color": "#facc15",
+          "width": 2.6,
+          "dashed": false,
+          "arrow": "both",
+          "label": "ดึงค่า/แก้ DOM"
+        },
+        {
+          "id": "c_css_js",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "n_css",
+          "toId": "n_js",
+          "color": "#38bdf8",
+          "width": 2.4,
+          "dashed": true,
+          "arrow": "end",
+          "label": "สลับ Class/Animation"
+        },
+        {
+          "id": "c_js_fn",
+          "type": "connector",
+          "layerId": "layer_rules",
+          "fromId": "n_js",
+          "toId": "n_js_fn",
+          "color": "#facc15",
+          "width": 2.4,
+          "dashed": false,
+          "arrow": "end",
+          "label": "เรียกใช้ฟังก์ชัน"
+        },
+        {
+          "id": "c_js_state",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "n_js_fn",
+          "toId": "n_js_state",
+          "color": "#facc15",
+          "width": 2.4,
+          "dashed": false,
+          "arrow": "end",
+          "label": "ก่อให้เกิด Interactive UI"
+        },
+        {
+          "id": "c_js_to_http",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "n_js",
+          "toId": "j_http",
+          "color": "#22d3ee",
+          "width": 3,
+          "dashed": false,
+          "arrow": "both",
+          "label": "HTTP/REST + JSON"
+        },
+        {
+          "id": "c_http_to_dotnet",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_http",
+          "toId": "n_dotnet",
+          "color": "#22d3ee",
+          "width": 3,
+          "dashed": false,
+          "arrow": "both",
+          "label": "Request / Response"
+        },
+        {
+          "id": "c_dotnet_pipe",
+          "type": "connector",
+          "layerId": "layer_rules",
+          "fromId": "n_dotnet",
+          "toId": "n_dotnet_pipe",
+          "color": "#c084fc",
+          "width": 2.4,
+          "dashed": true,
+          "arrow": "both",
+          "label": "กรองสิทธิ์ก่อนเข้า API"
+        },
+        {
+          "id": "c_dotnet_csharp",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "n_dotnet",
+          "toId": "n_csharp",
+          "color": "#a855f7",
+          "width": 3,
+          "dashed": false,
+          "arrow": "both",
+          "label": "รันโค้ดประมวลผล"
+        },
+        {
+          "id": "c_cs_fn",
+          "type": "connector",
+          "layerId": "layer_rules",
+          "fromId": "n_csharp",
+          "toId": "n_cs_fn",
+          "color": "#818cf8",
+          "width": 2.4,
+          "dashed": false,
+          "arrow": "end",
+          "label": "จัดโครงสร้างบริการ"
+        },
+        {
+          "id": "c_cs_ef",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "n_csharp",
+          "toId": "n_efcore",
+          "color": "#f472b6",
+          "width": 2.8,
+          "dashed": false,
+          "arrow": "both",
+          "label": "LINQ Query Object"
+        },
+        {
+          "id": "c_ef_sec",
+          "type": "connector",
+          "layerId": "layer_rules",
+          "fromId": "n_efcore",
+          "toId": "n_sec_rule",
+          "color": "#f87171",
+          "width": 2.4,
+          "dashed": true,
+          "arrow": "end",
+          "label": "บังคับกฎกัน SQLi"
+        },
+        {
+          "id": "c_ef_to_jdata",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "n_efcore",
+          "toId": "j_data",
+          "color": "#34d399",
+          "width": 3,
+          "dashed": false,
+          "arrow": "both",
+          "label": "ส่งคำสั่ง SQL / รับ Result"
+        },
+        {
+          "id": "c_jdata_to_sql",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_data",
+          "toId": "n_sql",
+          "color": "#34d399",
+          "width": 3,
+          "dashed": false,
+          "arrow": "both",
+          "label": "TCP / Connection Pool"
+        },
+        {
+          "id": "c_jdata_to_proc",
+          "type": "connector",
+          "layerId": "layer_rules",
+          "fromId": "j_data",
+          "toId": "n_sql_proc",
+          "color": "#34d399",
+          "width": 2.4,
+          "dashed": true,
+          "arrow": "end",
+          "label": "เรียก Stored Proc"
+        },
+        {
+          "id": "c_sql_crud",
+          "type": "connector",
+          "layerId": "layer_rules",
+          "fromId": "n_sql",
+          "toId": "n_sql_crud",
+          "color": "#10b981",
+          "width": 2.4,
+          "dashed": false,
+          "arrow": "end",
+          "label": "จัดการชุดข้อมูล"
+        },
+        {
+          "id": "c_sql_acid",
+          "type": "connector",
+          "layerId": "layer_rules",
+          "fromId": "n_sql_crud",
+          "toId": "n_sql_acid",
+          "color": "#a3e635",
+          "width": 2.4,
+          "dashed": true,
+          "arrow": "end",
+          "label": "คุมความถูกต้อง"
+        },
+        {
+          "id": "c_sql_perf",
+          "type": "connector",
+          "layerId": "layer_rules",
+          "fromId": "n_sql",
+          "toId": "n_sql_perf",
+          "color": "#a3e635",
+          "width": 2.4,
+          "dashed": true,
+          "arrow": "both",
+          "label": "เร่งความเร็วค้นหา"
+        },
+        {
+          "id": "c_sql_backup",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "n_sql",
+          "toId": "n_sql_backup",
+          "color": "#22d3ee",
+          "width": 2.4,
+          "dashed": false,
+          "arrow": "end",
+          "label": "บันทึกลงดิสก์ถาวร"
+        },
+        {
+          "id": "c_front_syn",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "n_js_state",
+          "toId": "j_synergy",
+          "color": "#38bdf8",
+          "width": 2.6,
+          "dashed": false,
+          "arrow": "end",
+          "label": "ส่งมอบหน้าจอผู้ใช้"
+        },
+        {
+          "id": "c_back_syn",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "n_sec_rule",
+          "toId": "j_synergy",
+          "color": "#a855f7",
+          "width": 2.6,
+          "dashed": false,
+          "arrow": "end",
+          "label": "ส่งมอบความเร็วและปลอดภัย"
+        },
+        {
+          "id": "c_sql_syn",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "n_sql_proc",
+          "toId": "j_synergy",
+          "color": "#34d399",
+          "width": 2.6,
+          "dashed": false,
+          "arrow": "end",
+          "label": "ส่งมอบความแม่นยำข้อมูล"
+        },
+        {
+          "id": "c_syn_ux",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_synergy",
+          "toId": "n_ben_ux",
+          "color": "#38bdf8",
+          "width": 2.4,
+          "dashed": false,
+          "arrow": "end",
+          "label": "ก่อให้เกิด"
+        },
+        {
+          "id": "c_syn_scale",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_synergy",
+          "toId": "n_ben_scale",
+          "color": "#a855f7",
+          "width": 2.4,
+          "dashed": false,
+          "arrow": "end",
+          "label": "ก่อให้เกิด"
+        },
+        {
+          "id": "c_syn_sec",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_synergy",
+          "toId": "n_ben_sec",
+          "color": "#f87171",
+          "width": 2.4,
+          "dashed": false,
+          "arrow": "end",
+          "label": "ก่อให้เกิด"
+        },
+        {
+          "id": "c_syn_maint",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_synergy",
+          "toId": "n_ben_maint",
+          "color": "#34d399",
+          "width": 2.4,
+          "dashed": false,
+          "arrow": "end",
+          "label": "ก่อให้เกิด"
+        },
+        {
+          "id": "c_syn_wb",
+          "type": "connector",
+          "layerId": "layer_main",
+          "fromId": "j_synergy",
+          "toId": "n_wb_flow",
+          "color": "#facc15",
+          "width": 2.4,
+          "dashed": true,
+          "arrow": "end",
+          "label": "สรุป Flow ภาพรวม"
+        }
+      ]
+    }
+  ]
+}

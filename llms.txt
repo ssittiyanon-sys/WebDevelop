@@ -1,0 +1,15 @@
+# Suppakorn Sittiyanon (Jeff)
+
+> Multimedia specialist, 3D artist, and self-directed software engineering learner based in Hat Yai, Thailand.
+
+## Core Areas
+- 2D/3D Art & Multimedia: Photoshop, Illustrator, Blender, ZBrush, Substance Painter, After Effects
+- Software & Data: C#, SQL/SQL Server, HTML, CSS, JavaScript, TypeScript
+
+## Links
+- GitHub: https://github.com/ssittiyanon-sys
+- Art Portfolio: https://canva.link/mudo9tjjtcio7wn
+
+## Scope & Privacy
+- Public sections: Profile, Skills, Art/Dev Portfolio, Show Reel.
+- Private/restricted: Authentication forms, internal drafts, personal credentials.

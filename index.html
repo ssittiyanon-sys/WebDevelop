@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ศุภกร สิทธิยานนท์ (Jeff) — Creative Manager, 3D Artist &amp; Software Developer</title>
+    <meta name="description" content="พอร์ตโฟลิโอและประวัติของนายศุภกร สิทธิยานนท์ (เจฟฟ์) ประสบการณ์ 2D/3D, Multimedia, C#, SQL และ Web Development">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://ssittiyanon-sys.github.io/WebDevelop/">
+
+    <!-- Fonts: Plus Jakarta Sans + Noto Sans Thai -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Suppakorn Sittiyanon",
+        "alternateName": "Jeff",
+        "jobTitle": ["Creative Manager", "3D Artist", "Software Developer"],
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Hat Yai",
+            "addressRegion": "Songkhla",
+            "addressCountry": "TH"
+        },
+        "sameAs": [
+            "https://github.com/ssittiyanon-sys",
+            "https://canva.link/mudo9tjjtcio7wn"
+        ]
+    }
+    </script>
+
+    <link rel="stylesheet" href="../style/style.css">
+    <script src="../script/main.js" defer></script>
+</head>
+<body>
+
+    <!-- =====================================================
+         STICKY TOP HEADER (3 ZONES + DRAWER BUTTON)
+         ===================================================== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <!-- Left Zone -->
+            <div class="header-left">
+                <button type="button" class="icon-btn" id="drawer-open-btn" aria-label="เปิดเมนูด้านข้าง" aria-expanded="false" aria-controls="side-drawer">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+                <a href="#" class="brand">
+                    <img src="../images/logo.webp" alt="logo" class="brand-logo" width="34" height="34" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                    <span class="brand-mark" style="display: none;">SS</span>
+                    <span>s.sittiyanon</span>
+                </a>
+            </div>
+
+            <!-- Center Zone -->
+            <nav class="main-nav" aria-label="เมนูหลัก">
+                <ul>
+                    <li><a href="#Works" data-i18n="nav_works">Works</a></li>
+                    <li><a href="#Profile" data-i18n="nav_about">About me</a></li>
+                    <li><a href="#Skills" data-i18n="nav_skills">Skills</a></li>
+                    <li><a href="#Hire" data-i18n="nav_hire">Hire me</a></li>
+                    <li><a href="#Contact" data-i18n="nav_contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Right Zone -->
+            <div class="header-actions">
+                <button type="button" class="icon-btn" id="theme-toggle" aria-label="สลับโหมดสี สว่าง/มืด" title="สลับ Dark / Light Mode">
+                    <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+
+                <form role="search" class="search-box" id="search-form">
+                    <input type="search" name="q" placeholder="ค้นหา..." data-i18n-placeholder="search_placeholder" aria-label="ค้นหา">
+                </form>
+
+                <select class="lang-select" id="lang-select" aria-label="เลือกภาษา">
+                    <option value="th">ไทย</option>
+                    <option value="en">EN</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================
+         SLIDE-OUT <aside> DRAWER
+         ===================================================== -->
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <aside class="side-drawer" id="side-drawer" aria-label="เมนูเสริมและเข้าสู่ระบบ" aria-hidden="true">
+        <div class="drawer-header">
+            <div class="brand">
+                <span class="brand-mark">SS</span>
+                <span>s.sittiyanon</span>
+            </div>
+            <button type="button" class="icon-btn" id="drawer-close-btn" aria-label="ปิดเมนู">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+
+        <nav class="drawer-nav" aria-label="ทางลัด">
+            <a href="#Works" data-i18n="drawer_works">Works — ผลงาน</a>
+            <a href="#Profile" data-i18n="drawer_about">About me — ประวัติ</a>
+            <a href="#Skills" data-i18n="drawer_skills">Skills — ทักษะ</a>
+            <a href="#Hire" data-i18n="drawer_hire">Hire me — ติดต่อจ้างงาน</a>
+            <a href="#Contact" data-i18n="drawer_contact">Contact — ช่องทางติดต่อ</a>
+        </nav>
+
+        <form class="drawer-form" id="login-form">
+            <fieldset>
+                <legend data-i18n="login_legend">เข้าสู่ระบบ / ลงทะเบียน</legend>
+                <div class="form-field">
+                    <label for="login-email" data-i18n="login_email">อีเมล</label>
+                    <input type="email" id="login-email" name="login_email" placeholder="กรอก email ที่นี่" data-i18n-placeholder="login_email_ph" required>
+                </div>
+                <div class="form-field">
+                    <label for="login-password" data-i18n="login_pass">รหัสผ่าน</label>
+                    <input type="password" id="login-password" name="login_password" placeholder="••••••••" required>
+                </div>
+                <label class="checkbox-row" for="user-auth-allow">
+                    <input type="checkbox" id="user-auth-allow" name="user_auth_allow" required>
+                    <span data-i18n="login_consent">อนุญาตให้เข้าถึงข้อมูลส่วนตัวตามนโยบายเว็บไซต์</span>
+                </label>
+                <button type="submit" class="btn btn-accent btn-full" data-i18n="login_btn">เข้าสู่ระบบ</button>
+                <div class="form-toast" id="login-toast" role="status"></div>
+            </fieldset>
+        </form>
+    </aside>
+
+    <!-- =====================================================
+         MAIN LANDING PAGE
+         ===================================================== -->
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div>
+                        <div class="hero-eyebrow">
+                            <span class="dot"></span>
+                            <span data-i18n="hero_badge">พร้อมรับงานโปรเจกต์คัดสรร · หาดใหญ่, ประเทศไทย</span>
+                        </div>
+                        <h1 data-i18n-html="hero_title">
+                            Creative Manager, <span>3D Artist</span> &amp; Software Developer
+                        </h1>
+                        <p class="hero-intro" data-i18n-html="hero_intro">
+                            <strong>นายศุภกร สิทธิยานนท์ (เจฟฟ์)</strong> — ผสานทักษะด้านศิลปะ 2D/3D และงาน Multimedia เข้ากับโลก Software Engineering (C#, SQL, Web) เพื่อสร้างงานที่ทั้งสวยและใช้งานได้จริงในยุค AI
+                        </p>
+                        <div class="hero-cta">
+                            <a href="#Hire" class="btn btn-primary" data-i18n="hero_cta_hire">ติดต่อจ้างงาน</a>
+                            <a href="#Works" class="btn btn-outline" data-i18n="hero_cta_works">ดูผลงาน</a>
+                        </div>
+                    </div>
+
+                    <figure class="portrait-card">
+                        <div class="portrait-bg" aria-hidden="true"></div>
+                        <img
+                            class="portrait-img"
+                            src="../images/20260302_Profile_w1569_h1044_Professional_V01.jpg"
+                            onerror="this.src='https://placehold.co/640x800/1E1E22/F2EFE9?text=Suppakorn+S.'"
+                            alt="Suppakorn Sittiyanon — Jeff"
+                        >
+                        <figcaption class="portrait-caption">
+                            <div>
+                                <strong>Suppakorn Sittiyanon</strong>
+                                <small data-i18n="hero_caption_sub">พอร์ตโฟลิโองาน Art &amp; Dev</small>
+                            </div>
+                            <span class="tag">2026</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <!-- Endless Interactive Program Marquee (Hover + Scroll Wheel / Drag) -->
+            <div class="tool-marquee-wrap">
+                <div class="tool-marquee" id="tool-marquee" aria-label="โปรแกรมและเครื่องมือหลัก (ชี้เมาส์เพื่อเลื่อนดูได้ไม่จำกัด)">
+                    <div class="tool-track" id="tool-track">
+                        <!-- ชุดที่ 1 -->
+                        <div class="tool-group">
+                            <span class="tool-item">Photoshop</span>
+                            <span class="tool-item">Illustrator</span>
+                            <span class="tool-item">Blender</span>
+                            <span class="tool-item">ZBrush</span>
+                            <span class="tool-item">Substance Painter</span>
+                            <span class="tool-item">Maya</span>
+                            <span class="tool-item">Marvelous Designer</span>
+                            <span class="tool-item">After Effects</span>
+                            <span class="tool-item">Premiere Pro</span>
+                            <span class="tool-item">C# / ASP.NET Core</span>
+                            <span class="tool-item">SQL Server</span>
+                            <span class="tool-item">HTML · CSS · JS</span>
+                            <span class="tool-item">Python</span>
+                        </div>
+                        <!-- ชุดที่ 2 (ซ้ำสำหรับวน Endless ไร้รอยต่อ) -->
+                        <div class="tool-group" aria-hidden="true">
+                            <span class="tool-item">Photoshop</span>
+                            <span class="tool-item">Illustrator</span>
+                            <span class="tool-item">Blender</span>
+                            <span class="tool-item">ZBrush</span>
+                            <span class="tool-item">Substance Painter</span>
+                            <span class="tool-item">Maya</span>
+                            <span class="tool-item">Marvelous Designer</span>
+                            <span class="tool-item">After Effects</span>
+                            <span class="tool-item">Premiere Pro</span>
+                            <span class="tool-item">C# / ASP.NET Core</span>
+                            <span class="tool-item">SQL Server</span>
+                            <span class="tool-item">HTML · CSS · JS</span>
+                            <span class="tool-item">Python</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. WORKS SECTION (2-Column Editorial Split + Filter Tabs) -->
+        <section id="Works" class="section">
+            <div class="container">
+                <div class="works-header">
+                    <div>
+                        <p class="section-eyebrow" data-i18n="works_eyebrow">Works &amp; Case Studies</p>
+                        <h2 class="section-title" data-i18n="works_title">ผลงานที่ผ่านมา</h2>
+                        <p class="section-subtitle" data-i18n="works_sub">เทียบงาน 2 ฝั่งพร้อมกัน หรือกดสลับดูเฉพาะสาย Art Life / Dev Life</p>
+                    </div>
+
+                    <div class="tab-bar" role="tablist" aria-label="กรองสายผลงาน">
+                        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-filter="all" data-i18n="tab_all">ทั้งหมด</button>
+                        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="art" data-i18n="tab_art">Art Life (2D/3D)</button>
+                        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-filter="dev" data-i18n="tab_dev">Dev Life (Software)</button>
+                    </div>
+                </div>
+
+                <div class="works-split" id="works-split">
+                    <!-- LEFT COLUMN: ART LIFE -->
+                    <div class="works-column" id="col-art" data-category="art">
+                        <div class="column-header">
+                            <h3 data-i18n="art_col_title">Art Life (2D / 3D / VFX)</h3>
+                            <a href="https://canva.link/mudo9tjjtcio7wn" target="_blank" rel="noopener">
+                                Canva Portfolio
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                            </a>
+                        </div>
+                        <div class="cards-grid">
+                            <article class="project-card">
+                                <div class="project-visual">
+                                    <span class="visual-badge">3D Character &amp; Asset</span>
+                                </div>
+                                <div class="project-body">
+                                    <div class="project-top">
+                                        <h4 data-i18n="p1_title">3D Sculpting &amp; LookDev</h4>
+                                        <a href="https://canva.link/mudo9tjjtcio7wn" target="_blank" rel="noopener" class="arrow-btn" aria-label="เปิดดูผลงาน 3D">↗</a>
+                                    </div>
+                                    <p data-i18n="p1_desc">งานปั้นโมเดลตัวละคร, Hard Surface และทำ Texture PBR ด้วย Blender, ZBrush และ Substance Painter</p>
+                                    <div class="tag-row">
+                                        <span class="tag">Blender</span>
+                                        <span class="tag">ZBrush</span>
+                                        <span class="tag">Substance Painter</span>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="project-card">
+                                <div class="project-visual alt-tint">
+                                    <span class="visual-badge">Brand &amp; Motion</span>
+                                </div>
+                                <div class="project-body">
+                                    <div class="project-top">
+                                        <h4 data-i18n="p2_title">Multimedia &amp; Motion Graphics</h4>
+                                        <a href="https://canva.link/mudo9tjjtcio7wn" target="_blank" rel="noopener" class="arrow-btn" aria-label="เปิดดูผลงาน Motion">↗</a>
+                                    </div>
+                                    <p data-i18n="p2_desc">ดูแลทิศทาง Brand Identity, สื่อโปรโมต และงานตัดต่อ/VFX สำหรับองค์กรและสินค้าจริง</p>
+                                    <div class="tag-row">
+                                        <span class="tag">After Effects</span>
+                                        <span class="tag">Premiere Pro</span>
+                                        <span class="tag">Illustrator</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT COLUMN: DEV LIFE -->
+                    <div class="works-column" id="col-dev" data-category="dev">
+                        <div class="column-header">
+                            <h3 data-i18n="dev_col_title">Dev Life (Software / API)</h3>
+                            <a href="https://github.com/ssittiyanon-sys" target="_blank" rel="noopener">
+                                GitHub Profile
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                            </a>
+                        </div>
+                        <div class="cards-grid">
+                            <article class="project-card">
+                                <div class="project-visual alt-tint">
+                                    <span class="visual-badge">Backend &amp; Architecture</span>
+                                </div>
+                                <div class="project-body">
+                                    <div class="project-top">
+                                        <h4 data-i18n="p3_title">Matchmaking &amp; Web API</h4>
+                                        <a href="https://github.com/ssittiyanon-sys" target="_blank" rel="noopener" class="arrow-btn" aria-label="เปิดดูโค้ดบน GitHub">↗</a>
+                                    </div>
+                                    <p data-i18n="p3_desc">มินิโปรเจกต์ REST API ด้วย C# / ASP.NET Core จัดโครงสร้าง Controllers, DTOs, Models และเชื่อมต่อฐานข้อมูล</p>
+                                    <div class="tag-row">
+                                        <span class="tag">C#</span>
+                                        <span class="tag">ASP.NET Core</span>
+                                        <span class="tag">SQL Server</span>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="project-card">
+                                <div class="project-visual">
+                                    <span class="visual-badge">System Concept</span>
+                                </div>
+                                <div class="project-body">
+                                    <div class="project-top">
+                                        <h4 data-i18n="p4_title">Factory 4.0 &amp; Web UI</h4>
+                                        <a href="https://github.com/ssittiyanon-sys" target="_blank" rel="noopener" class="arrow-btn" aria-label="เปิดดูโปรเจกต์เพิ่มเติม">↗</a>
+                                    </div>
+                                    <p data-i18n="p4_desc">แนวคิดและต้นแบบระบบจัดการข้อมูล/แดชบอร์ด รวมถึงโปรเจกต์เว็บพอร์ตโฟลิโอและ UI สมัยใหม่</p>
+                                    <div class="tag-row">
+                                        <span class="tag">HTML5</span>
+                                        <span class="tag">CSS3</span>
+                                        <span class="tag">JavaScript</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. ABOUT & EXPERIENCE SECTION (#Profile) -->
+        <section id="Profile" class="section section-divider">
+            <div class="container">
+                <p class="section-eyebrow" data-i18n="profile_eyebrow">Experience &amp; Background</p>
+                <h2 class="section-title" data-i18n="profile_title">ประวัติและเส้นทางการทำงาน</h2>
+
+                <div class="profile-grid">
+                    <!-- Left: Summary Card with Details -->
+                    <article class="profile-card">
+                        <h3 data-i18n="bio_title">ประวัติโดยย่อ</h3>
+                        <p data-i18n-html="bio_short">
+                            <abbr title="AKA Jeffrey"><strong>นายศุภกร สิทธิยานนท์</strong></abbr> หรือ <strong>เจฟฟ์</strong> — Senior &amp; Creative Manager ด้าน Multimedia ที่กำลังต่อยอดสู่สาย Software Engineering อย่างเต็มตัว
+                        </p>
+                        <details class="bio-details">
+                            <summary data-i18n="bio_more">อ่านประวัติฉบับเต็ม (show more)</summary>
+                            <p data-i18n="bio_full">
+                                อดีตผู้บริหารสาขาการจัดการที่มีความสามารถด้านศิลปะ เคยเปิดกิจการเลเซอร์คัตติ้งและ UV Printing ขนาดเล็กทั้ง offline และ online ก่อนปิดตัวลงในช่วงน้ำท่วมใหญ่ที่หาดใหญ่ปี 2025 เคยร่วมก่อตั้ง Vertex Agri Plus co.,ltd ในฐานะกรรมการบริษัทและบอร์ดบริหาร ดูแลสื่อและควบคุม Multi-Media Project ทั้งหมดให้อยู่ใน Scope ของ Brand Identity และ Corporate Identity ปัจจุบันมุ่งมั่นพัฒนาตัวเองด้าน Software Development, Math, และระบบฐานข้อมูล เพื่อขับเคลื่อนงานสร้างสรรค์และเทคโนโลยีไปด้วยกันในยุคแห่ง AI
+                            </p>
+                        </details>
+                    </article>
+
+                    <!-- Right: Timelines -->
+                    <div class="timeline-stack">
+                        <div class="timeline-group">
+                            <h3 data-i18n="exp_title">ประวัติการทำงาน</h3>
+                            <ul class="timeline">
+                                <li>
+                                    <span class="timeline-year">2025 – 2026</span>
+                                    <strong>Lapin Decor 19 co.,ltd</strong>
+                                    <p data-i18n="exp1_role">เจ้าพนักงานปฏิบัติการ</p>
+                                </li>
+                                <li>
+                                    <span class="timeline-year">2021 – 2024</span>
+                                    <strong>Vertex Agri Plus co.,ltd</strong>
+                                    <p data-i18n="exp2_role">ผู้ร่วมก่อตั้ง, กรรมการบริษัท และผู้บริหารจัดการด้านสื่อ Multi-Media</p>
+                                </li>
+                                <li>
+                                    <span class="timeline-year">2017 – 2019</span>
+                                    <strong>Ohh la la co.,ltd</strong>
+                                    <p data-i18n="exp3_role">Creative Manager</p>
+                                </li>
+                                <li>
+                                    <span class="timeline-year">2012 – 2016</span>
+                                    <strong>Freelance</strong>
+                                    <p data-i18n="exp4_role">2D &amp; 3D Artist</p>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="timeline-group">
+                            <h3 data-i18n="edu_title">ประวัติการศึกษา</h3>
+                            <ul class="timeline">
+                                <li>
+                                    <span class="timeline-year" data-i18n="edu1_year">เรียนรู้ด้วยตนเอง</span>
+                                    <strong data-i18n="edu1_title">Software Engineering &amp; Game Development</strong>
+                                    <p data-i18n="edu1_desc">พัฒนาทักษะอย่างต่อเนื่อง</p>
+                                </li>
+                                <li>
+                                    <span class="timeline-year" data-i18n="edu2_year">ปริญญาโท</span>
+                                    <strong data-i18n="edu2_title">มหาวิทยาลัยรามคำแหง</strong>
+                                </li>
+                                <li>
+                                    <span class="timeline-year" data-i18n="edu3_year">ปริญญาตรี</span>
+                                    <strong data-i18n="edu3_title">มหาวิทยาลัยรังสิต</strong>
+                                </li>
+                                <li>
+                                    <span class="timeline-year" data-i18n="edu4_year">มัธยม / ประถม</span>
+                                    <strong data-i18n="edu4_title">โรงเรียนหาดใหญ่วิทยาลัย / โรงเรียนแสงทองวิทยา</strong>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. SKILLS SECTION (Bento 2-Column) -->
+        <section id="Skills" class="section section-divider">
+            <div class="container">
+                <p class="section-eyebrow" data-i18n="skills_eyebrow">Capabilities</p>
+                <h2 class="section-title" data-i18n="skills_title">ทักษะและความชำนาญ</h2>
+
+                <div class="skills-bento">
+                    <article class="bento-card">
+                        <h3 data-i18n="skills_have">ทักษะที่มีอยู่</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>Photoshop</span><span>10 / 10</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 100%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>Illustrator</span><span>10 / 10</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 100%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>Blender</span><span>9 / 10</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 90%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>After Effects</span><span>9 / 10</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 90%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>Premiere Pro</span><span>8 / 10</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 80%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>ZBrush</span><span>8 / 10</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 80%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>Substance Painter</span><span>8 / 10</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 80%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>Maya</span><span>6 / 10</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 60%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>Marvelous Designer</span><span>6 / 10</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 60%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>VS / VS Code</span><span>6 / 10</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 60%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>SQL Server Management Studio (SSMS)</span><span>5 / 10</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 50%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span data-i18n="skill_soft">การบริหารจัดการ, ควบคุมงบประมาณ</span><span>9 / 10</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 90%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span data-i18n="skill_soft2">สื่อสารภาษาอังกฤษ ฟัง พูด อ่าน เขียน</span><span>8 / 10</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 80%;"></div></div>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="bento-card">
+                        <h3 data-i18n="skills_learning">ทักษะที่กำลังฝึกฝน</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>SQL &amp; Database</span><span>75%</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 75%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>C#</span><span>65%</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 65%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>Discrete Math</span><span>60%</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 60%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>Calculus 1 &amp; 2</span><span>30%</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 30%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>C++</span><span>25%</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 25%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>HTML / CSS / JS</span><span>20%</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 20%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span data-i18n="skill_lang">Python</span><span>10%</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 10%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span data-i18n="skill_lang2">ภาษาฝรั่งเศส</span><span>10%</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 10%;"></div></div>
+                            </li>
+                            <li class="skill-item">
+                                <div class="skill-meta"><span>TypeScript, Linux/Bash, Networking, AWS, x64 ASM, ERP/CRM</span><span data-i18n="skill_roadmap">เป้าหมายถัดไป</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 4%;"></div></div>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. HIRE / CONTACT FORM SECTION -->
+        <section id="Hire" class="section section-divider">
+            <div class="container">
+                <p class="section-eyebrow" data-i18n="hire_eyebrow">Let's Talk</p>
+                <h2 class="section-title" data-i18n="hire_title">ติดต่อจ้างงาน</h2>
+                <p class="section-subtitle" data-i18n="hire_sub">โปรดกรอกรายละเอียดโปรเจกต์และงบประมาณโดยประมาณ เพื่อให้ประเมินขอบเขตงานได้เร็วขึ้น</p>
+
+                <div class="hire-card">
+                    <form id="hire-form">
+                        <div class="hire-grid">
+                            <div class="form-field">
+                                <label for="contact-name" data-i18n="hire_name">ชื่อของลูกค้า</label>
+                                <input type="text" id="contact-name" name="contact_name" placeholder="กรุณากรอกชื่อของลูกค้า" data-i18n-placeholder="hire_name_ph" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="contact-email" data-i18n="hire_email">อีเมลติดต่อกลับ</label>
+                                <input type="email" id="contact-email" name="contact_email" placeholder="name@example.com" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="job-select" data-i18n="hire_type">เลือกประเภทงาน</label>
+                                <select id="job-select" name="job_select">
+                                    <option value="job-art" data-i18n="opt_art">งานสาย Art 2D/3D</option>
+                                    <option value="job-dev" data-i18n="opt_dev">งานสาย Software Development</option>
+                                    <option value="job-web" data-i18n="opt_web">งานสร้างเว็บไซต์</option>
+                                </select>
+                            </div>
+                            <div class="form-field">
+                                <label for="customer-deadline" data-i18n="hire_deadline">กำหนดส่ง</label>
+                                <input type="date" id="customer-deadline" name="customer_deadline">
+                            </div>
+                            <div class="form-field full">
+                                <label for="long-brief" data-i18n="hire_brief">บรีฟงาน</label>
+                                <textarea id="long-brief" name="long_brief" rows="5" placeholder="กรุณาระบุรายละเอียดเกี่ยวกับงานโดยละเอียด..." data-i18n-placeholder="hire_brief_ph"></textarea>
+                            </div>
+                            <div class="form-field full">
+                                <label for="customer-budget" data-i18n="hire_budget">งบประมาณโดยประมาณ</label>
+                                <div class="range-row">
+                                    <input type="range" id="customer-budget" name="customer_budget" min="0" max="50000" step="500" value="10000">
+                                    <div class="budget-pill">
+                                        <output id="budget-display" for="customer-budget">10,000</output>
+                                        <span data-i18n="currency">บาท</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="full">
+                                <button type="submit" class="btn btn-accent" data-i18n="hire_submit">ส่งรายละเอียดโปรเจกต์</button>
+                                <div class="form-toast" id="hire-toast" role="status"></div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================
+         FOOTER (#Contact)
+         ===================================================== -->
+    <footer id="Contact" class="site-footer">
+        <div class="container">
+            <p class="section-eyebrow" data-i18n="contact_eyebrow">Contact</p>
+            <h2 class="section-title footer-title" data-i18n="contact_title">ติดต่อได้ที่</h2>
+
+            <div class="footer-grid">
+                <div class="contact-card">
+                    <small data-i18n="contact_phone">Phone</small>
+                    <a href="tel:0829924494">082-9924-494</a>
+                </div>
+                <div class="contact-card">
+                    <small data-i18n="contact_email">Email</small>
+                    <a href="mailto:s.sittiyanon@gmail.com">s.sittiyanon@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 spk.rt co.,ltd</span>
+                <span data-i18n="footer_built">พัฒนาด้วย Semantic HTML5, Modern CSS และ Vanilla JS</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
