@@ -1,216 +1,272 @@
 (() => {
-  "use strict";
+    "use strict";
 
-  const CONTACT_EMAIL = "s.sittiyanon@gmail.com";
-  const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${CONTACT_EMAIL}`;
-  const HOME_LIMIT = 8;
+    const CONTACT_EMAIL = "s.sittiyanon@gmail.com";
+    const FORMSUBMIT_ENDPOINT = `https://formsubmit.co/ajax/${CONTACT_EMAIL}`;
+    const THEME_KEY = "portfolio_theme";
 
-  // =========================================================================
-  // [PORTFOLIO DATA] จุดเพิ่มผลงานหลัก — แยกชัดเจนระหว่าง ART และ DEV
-  // หมายเหตุ: ไม่เก็บฟิลด์ค่าเงิน (price/budget/currency) และ datetime ในข้อมูลนี้
-  // =========================================================================
-  const PORTFOLIO_ITEMS = [
-    // -------------------- [ART ITEMS: เริ่มเพิ่มงาน ART ตรงนี้] --------------------
-    {
-      id: "art-01",
-      category: "ART",
-      title: "3D Character & Prop Study",
-      summary: "ปั้นโมเดลและทำพื้นผิวสำหรับงานเรนเดอร์",
-      image: "images/20260302_Profile_w1569_h1044_Professional_V01.jpg",
-      tags: ["Blender", "ZBrush", "Substance Painter"],
-      url: "#works"
-    },
-    {
-      id: "art-02",
-      category: "ART",
-      title: "Brand Identity & Visual System",
-      summary: "ออกแบบอัตลักษณ์และกราฟิกสื่อสาร",
-      image: "images/logo.webp",
-      tags: ["Identity", "Art Direction"],
-      url: "#works"
-    },
-    // -------------------- [ART ITEMS: สิ้นสุดงาน ART] -------------------------
+    // =====================================================
+    // 1. THEME TOGGLE (LIGHT / DARK)
+    // =====================================================
+    const root = document.documentElement;
+    const themeBtn = document.getElementById("theme-toggle");
+    const moonIcon = document.getElementById("theme-icon-moon");
+    const sunIcon = document.getElementById("theme-icon-sun");
 
-    // -------------------- [DEV ITEMS: เริ่มเพิ่มงาน DEV ตรงนี้] --------------------
-    {
-      id: "dev-01",
-      category: "DEV",
-      title: "Mindsketch Workspace",
-      summary: "เว็บแอปและเครื่องมือจัดระเบียบไอเดีย",
-      image: "images/logo.webp",
-      tags: ["Frontend", "TypeScript", "Tooling"],
-      url: "https://github.com/ssittiyanon-sys/Mindsketch"
-    },
-    {
-      id: "dev-02",
-      category: "DEV",
-      title: "Portfolio Fullstack Architecture",
-      summary: "สถาปัตยกรรมพอร์ตโฟลิโอแบบแยกส่วนและพร้อมต่อยอด",
-      image: "images/logo.webp",
-      tags: ["HTML/JS", "API", "SQL"],
-      url: "https://github.com/ssittiyanon-sys/portfolio-fullstack"
-    }
-    // -------------------- [DEV ITEMS: สิ้นสุดงาน DEV] -------------------------
-  ];
-
-  // ลบค่าเงินและ datetime ออกจากสตริง/อ็อบเจกต์เสมอ
-  const FORBIDDEN_KEY_RE = /(price|cost|budget|currency|amount|fee|datetime|timestamp|created_?at|updated_?at|date|time)/i;
-  const CURRENCY_RE = /(?:฿|\$|€|£|¥|THB|USD|EUR|GBP|บาท|สตางค์)\s*\d+(?:[.,]\d+)?|\d+(?:[.,]\d+)?\s*(?:฿|\$|€|£|¥|THB|USD|EUR|GBP|บาท|สตางค์)/gi;
-  const DATETIME_RE = /\b\d{4}-\d{2}-\d{2}(?:[T\s]\d{2}:\d{2}(?::\d{2})?(?:Z|[+-]\d{2}:?\d{2})?)?\b|\b\d{1,2}:\d{2}(?::\d{2})?\s*(?:AM|PM|น\.)?\b/gi;
-
-  function sanitizeText(value) {
-    return String(value ?? "")
-      .replace(DATETIME_RE, "")
-      .replace(CURRENCY_RE, "")
-      .replace(/\s{2,}/g, " ")
-      .trim();
-  }
-
-  function sanitizeItem(item) {
-    const clean = {};
-    for (const [k, v] of Object.entries(item)) {
-      if (FORBIDDEN_KEY_RE.test(k)) continue;
-      clean[k] = Array.isArray(v) ? v.map(sanitizeText) : sanitizeText(v);
-    }
-    clean.category = clean.category === "DEV" ? "DEV" : "ART";
-    return clean;
-  }
-
-  // -------------------- RENDER WORKS (ART / DEV) --------------------
-  const worksGrid = document.getElementById("worksGrid");
-  const filterButtons = Array.from(document.querySelectorAll(".filter-btn[data-filter]"));
-  const toggleAllBtn = document.getElementById("toggleAllWorksBtn");
-
-  let activeFilter = "ALL";
-  let showAllWorks = false;
-
-  function renderWorks() {
-    if (!worksGrid) return;
-
-    const cleanedItems = PORTFOLIO_ITEMS.map(sanitizeItem);
-    const filtered = activeFilter === "ALL"
-      ? cleanedItems
-      : cleanedItems.filter((item) => item.category === activeFilter);
-
-    const visibleItems = showAllWorks ? filtered : filtered.slice(0, HOME_LIMIT);
-
-    worksGrid.innerHTML = "";
-
-    if (visibleItems.length === 0) {
-      worksGrid.innerHTML = `<p class="empty-works">ยังไม่มีผลงานในหมวด ${activeFilter}</p>`;
-      return;
+    function applyTheme(theme) {
+        const next = theme === "light" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        try { localStorage.setItem(THEME_KEY, next); } catch {}
+        if (moonIcon) moonIcon.style.display = next === "light" ? "block" : "none";
+        if (sunIcon) sunIcon.style.display = next === "dark" ? "block" : "none";
     }
 
-    const fragment = document.createDocumentFragment();
-    for (const item of visibleItems) {
-      const card = document.createElement("article");
-      card.className = `work-card work-card--${item.category.toLowerCase()}`;
-      card.dataset.category = item.category;
+    let savedTheme = "dark";
+    try { savedTheme = localStorage.getItem(THEME_KEY) || "dark"; } catch {}
+    applyTheme(savedTheme);
 
-      const tagsHtml = (item.tags || [])
-        .map((t) => `<span class="tag">${escapeHtml(t)}</span>`)
-        .join("");
-
-      card.innerHTML = `
-        <div class="work-thumb">
-          <img src="${escapeAttribute(item.image)}" alt="${escapeAttribute(item.title)}" loading="lazy" />
-          <span class="work-badge">${escapeHtml(item.category)}</span>
-        </div>
-        <div class="work-body">
-          <h3>${escapeHtml(item.title)}</h3>
-          <p>${escapeHtml(item.summary)}</p>
-          <div class="work-tags">${tagsHtml}</div>
-          <a class="work-link" href="${escapeAttribute(item.url || "#works")}" target="_blank" rel="noopener noreferrer">ดูรายละเอียด</a>
-        </div>
-      `;
-      fragment.appendChild(card);
-    }
-
-    worksGrid.appendChild(fragment);
-
-    if (toggleAllBtn) {
-      toggleAllBtn.textContent = showAllWorks ? `Show Top ${HOME_LIMIT}` : `Show All (${filtered.length})`;
-      toggleAllBtn.hidden = filtered.length <= HOME_LIMIT;
-    }
-  }
-
-  filterButtons.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      activeFilter = btn.dataset.filter || "ALL";
-      showAllWorks = false;
-      filterButtons.forEach((b) => b.classList.toggle("is-active", b === btn));
-      renderWorks();
+    themeBtn?.addEventListener("click", () => {
+        const current = root.getAttribute("data-theme") === "light" ? "light" : "dark";
+        applyTheme(current === "dark" ? "light" : "dark");
     });
-  });
 
-  if (toggleAllBtn) {
-    toggleAllBtn.addEventListener("click", () => {
-      showAllWorks = !showAllWorks;
-      renderWorks();
+    // =====================================================
+    // 2. SIDE DRAWER
+    // =====================================================
+    const drawer = document.getElementById("side-drawer");
+    const backdrop = document.getElementById("drawer-backdrop");
+    const openBtn = document.getElementById("drawer-open-btn");
+    const closeBtn = document.getElementById("drawer-close-btn");
+
+    function setDrawer(open) {
+        drawer?.classList.toggle("is-open", open);
+        backdrop?.classList.toggle("is-open", open);
+        drawer?.setAttribute("aria-hidden", String(!open));
+        openBtn?.setAttribute("aria-expanded", String(open));
+    }
+
+    openBtn?.addEventListener("click", () => setDrawer(true));
+    closeBtn?.addEventListener("click", () => setDrawer(false));
+    backdrop?.addEventListener("click", () => setDrawer(false));
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") setDrawer(false);
     });
-  }
+    drawer?.querySelectorAll("a[href^='#']").forEach((a) => {
+        a.addEventListener("click", () => setDrawer(false));
+    });
 
-  // -------------------- CONTACT FORM -> s.sittiyanon@gmail.com --------------------
-  const contactForm = document.getElementById("contactForm");
-  const contactStatus = document.getElementById("contactStatus");
+    // =====================================================
+    // 3. WORKS EXTRA ITEMS (ART / DEV) + FILTER TABS
+    // =====================================================
+    const EXTRA_WORKS = {
+        ART: [
+            // เพิ่มงาน ART ใหม่ตรงนี้ เช่น:
+            // { badge: "3D Render", title: "ชื่อผลงาน ART", desc: "คำอธิบาย", tags: ["Blender"], url: "https://canva.link/mudo9tjjtcio7wn" }
+        ],
+        DEV: [
+            // เพิ่มงาน DEV ใหม่ตรงนี้ เช่น:
+            // { badge: "Web App", title: "ชื่อผลงาน DEV", desc: "คำอธิบาย", tags: ["C#", "SQL"], url: "https://github.com/ssittiyanon-sys" }
+        ]
+    };
 
-  if (contactForm) {
-    contactForm.addEventListener("submit", async (event) => {
-      event.preventDefault();
+    function appendExtraCards(columnId, items) {
+        const grid = document.querySelector(`#${columnId} .cards-grid`);
+        if (!grid || !Array.isArray(items) || items.length === 0) return;
 
-      const formData = new FormData(contactForm);
-      if (formData.get("_honey")) return;
+        for (const item of items) {
+            const card = document.createElement("article");
+            card.className = "project-card";
+            const tagsHtml = (item.tags || []).map((t) => `<span class="tag">${escapeHtml(t)}</span>`).join("");
+            card.innerHTML = `
+                <div class="project-visual"><span class="visual-badge">${escapeHtml(item.badge || "Work")}</span></div>
+                <div class="project-body">
+                    <div class="project-top">
+                        <h4>${escapeHtml(item.title || "Untitled")}</h4>
+                        <a href="${escapeSafeUrl(item.url)}" target="_blank" rel="noopener" class="arrow-btn">↗</a>
+                    </div>
+                    <p>${escapeHtml(item.desc || "")}</p>
+                    <div class="tag-row">${tagsHtml}</div>
+                </div>
+            `;
+            grid.appendChild(card);
+        }
+    }
 
-      const payload = {};
-      for (const [key, value] of formData.entries()) {
-        if (key === "_honey" || FORBIDDEN_KEY_RE.test(key)) continue;
-        payload[key] = sanitizeText(value);
-      }
+    appendExtraCards("col-art", EXTRA_WORKS.ART);
+    appendExtraCards("col-dev", EXTRA_WORKS.DEV);
 
-      if (contactStatus) contactStatus.textContent = "กำลังส่งอีเมล...";
+    const tabs = Array.from(document.querySelectorAll(".tab-btn[data-filter]"));
+    const colArt = document.getElementById("col-art");
+    const colDev = document.getElementById("col-dev");
 
-      try {
-        const res = await fetch(FORMSUBMIT_ENDPOINT, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json"
-          },
-          body: JSON.stringify(payload)
+    tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+            const filter = tab.dataset.filter || "all";
+            tabs.forEach((t) => {
+                const active = t === tab;
+                t.classList.toggle("active", active);
+                t.setAttribute("aria-selected", String(active));
+            });
+            if (colArt) colArt.hidden = filter === "dev";
+            if (colDev) colDev.hidden = filter === "art";
         });
-
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-
-        contactForm.reset();
-        if (contactStatus) {
-          contactStatus.textContent = `ส่งข้อความไปยัง ${CONTACT_EMAIL} เรียบร้อยแล้ว`;
-        }
-      } catch {
-        const subject = encodeURIComponent(payload._subject || "Portfolio Contact");
-        const body = encodeURIComponent(
-          `Name: ${payload.name || "-"}\nEmail: ${payload.email || "-"}\nCategory: ${payload.interest || "-"}\n\n${payload.message || ""}`
-        );
-        window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
-        if (contactStatus) {
-          contactStatus.textContent = `เปิดโปรแกรมอีเมลเพื่อส่งไปยัง ${CONTACT_EMAIL}`;
-        }
-      }
     });
-  }
 
-  function escapeHtml(str) {
-    return String(str)
-      .replaceAll("&", "&amp;")
-      .replaceAll("<", "&lt;")
-      .replaceAll(">", "&gt;")
-      .replaceAll('"', "&quot;")
-      .replaceAll("'", "&#39;");
-  }
+    // =====================================================
+    // 4. SEARCH FILTER
+    // =====================================================
+    const searchForm = document.getElementById("search-form");
+    const searchInput = searchForm?.querySelector("input[type='search']");
 
-  function escapeAttribute(str) {
-    const cleaned = escapeHtml(str);
-    return /^(https?:\/\/|#|images\/|picture\/|pictures\/)/i.test(cleaned) ? cleaned : "#works";
-  }
+    searchInput?.addEventListener("input", () => {
+        const q = searchInput.value.trim().toLowerCase();
+        document.querySelectorAll(".project-card").forEach((card) => {
+            card.style.display = !q || card.textContent.toLowerCase().includes(q) ? "" : "none";
+        });
+    });
 
-  renderWorks();
+    searchForm?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        document.getElementById("Works")?.scrollIntoView({ behavior: "smooth" });
+    });
+
+    // =====================================================
+    // 5. ENDLESS TOOL MARQUEE
+    // =====================================================
+    const marquee = document.getElementById("tool-marquee");
+    const track = document.getElementById("tool-track");
+    const firstGroup = track?.querySelector(".tool-group");
+
+    if (marquee && track && firstGroup) {
+        let offset = 0;
+        let isHovering = false;
+        let isDragging = false;
+        let dragStartX = 0;
+        let dragStartOffset = 0;
+
+        const getLoopWidth = () => firstGroup.getBoundingClientRect().width || 1;
+        const normalize = () => {
+            const w = getLoopWidth();
+            offset = ((offset % w) + w) % w;
+            track.style.transform = `translate3d(${-offset}px, 0, 0)`;
+        };
+
+        marquee.addEventListener("pointerenter", () => { isHovering = true; });
+        marquee.addEventListener("pointerleave", () => { isHovering = false; isDragging = false; marquee.classList.remove("is-dragging"); });
+        marquee.addEventListener("pointerdown", (e) => {
+            isDragging = true;
+            dragStartX = e.clientX;
+            dragStartOffset = offset;
+            marquee.classList.add("is-dragging");
+        });
+        window.addEventListener("pointermove", (e) => {
+            if (!isDragging) return;
+            offset = dragStartOffset - (e.clientX - dragStartX);
+            normalize();
+        });
+        window.addEventListener("pointerup", () => {
+            if (!isDragging) return;
+            isDragging = false;
+            marquee.classList.remove("is-dragging");
+        });
+        marquee.addEventListener("wheel", (e) => {
+            if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+                e.preventDefault();
+                offset += e.deltaY;
+                normalize();
+            }
+        }, { passive: false });
+
+        let lastTime = performance.now();
+        function tick(now) {
+            const dt = (now - lastTime) / 1000;
+            lastTime = now;
+            if (!isHovering && !isDragging) {
+                offset += 36 * dt;
+                normalize();
+            }
+            requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+    }
+
+    // =====================================================
+    // 6. HIRE FORM -> s.sittiyanon@gmail.com (NO CURRENCY / DATETIME)
+    // =====================================================
+    const hireForm = document.getElementById("hire-form");
+    const hireToast = document.getElementById("hire-toast");
+
+    hireForm?.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const fd = new FormData(hireForm);
+        const payload = {
+            name: String(fd.get("contact_name") || "").trim(),
+            email: String(fd.get("contact_email") || "").trim(),
+            category: String(fd.get("job_select") || "").trim(),
+            brief: String(fd.get("long_brief") || "").trim(),
+            _subject: `New Hire Inquiry — ${CONTACT_EMAIL}`
+        };
+
+        if (hireToast) hireToast.textContent = "กำลังส่งอีเมล...";
+        try {
+            const res = await fetch(FORMSUBMIT_ENDPOINT, {
+                method: "POST",
+                headers: { "Content-Type": "application/json", Accept: "application/json" },
+                body: JSON.stringify(payload)
+            });
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            hireForm.reset();
+            if (hireToast) hireToast.textContent = `ส่งข้อความไปยัง ${CONTACT_EMAIL} เรียบร้อยแล้ว`;
+        } catch {
+            const mailto = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(payload._subject)}&body=${encodeURIComponent(
+                `Name: ${payload.name}\nEmail: ${payload.email}\nCategory: ${payload.category}\n\n${payload.brief}`
+            )}`;
+            window.location.href = mailto;
+            if (hireToast) hireToast.textContent = `เปิดโปรแกรมอีเมลเพื่อส่งไปยัง ${CONTACT_EMAIL}`;
+        }
+    });
+
+    // =====================================================
+    // 7. DRAWER LOGIN DEMO TOAST + LANGUAGE SWITCH
+    // =====================================================
+    const loginForm = document.getElementById("login-form");
+    const loginToast = document.getElementById("login-toast");
+    loginForm?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (loginToast) loginToast.textContent = "บันทึกสถานะคำขอเข้าสู่ระบบแล้ว";
+    });
+
+    const I18N = {
+        en: {
+            nav_works: "Works", nav_about: "About me", nav_skills: "Skills", nav_hire: "Hire me", nav_contact: "Contact",
+            hero_cta_hire: "Hire me", hero_cta_works: "View works",
+            works_title: "Selected Works", tab_all: "All", tab_art: "Art Life (2D/3D)", tab_dev: "Dev Life (Software)",
+            hire_title: "Hire Me", hire_submit: "Send Project Brief", contact_title: "Contact"
+        }
+    };
+
+    const langSelect = document.getElementById("lang-select");
+    langSelect?.addEventListener("change", () => {
+        const lang = langSelect.value;
+        root.lang = lang;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+            const key = el.getAttribute("data-i18n");
+            if (!el.dataset.thDefault) el.dataset.thDefault = el.textContent;
+            el.textContent = lang === "en" && I18N.en[key] ? I18N.en[key] : el.dataset.thDefault;
+        });
+    });
+
+    function escapeHtml(str) {
+        return String(str ?? "")
+            .replaceAll("&", "&amp;")
+            .replaceAll("<", "&lt;")
+            .replaceAll(">", "&gt;")
+            .replaceAll('"', "&quot;")
+            .replaceAll("'", "&#39;");
+    }
+
+    function escapeSafeUrl(url) {
+        const s = String(url || "#").trim();
+        return /^(https?:\/\/|#|images\/|picture\/|pictures\/)/i.test(s) ? escapeHtml(s) : "#";
+    }
 })();
